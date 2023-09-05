@@ -1,11 +1,11 @@
 Meeting Notes:
 
 David
-- [ ] Make sure you have a LCO account (I'll add you to the project).
+- [X] Make sure you have a LCO account (I'll add you to the project).
 - Try exploring the LCO website.
 - Check every 2 days on how observations look.
 
-- [ ] Make an REU page in the wiki for organizing potential REU's and application materials
+- [X] Make an REU page in the wiki for organizing potential REU's and application materials
 
 - [ ] Read Chelouche paper (if I can find it).
 
