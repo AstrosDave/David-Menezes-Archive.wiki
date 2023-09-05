@@ -5,7 +5,7 @@ This wiki is intended to keep my research meeting records each time one is held.
 [link to Hugh's wiki](https://github.com/ActualMonday/Reverberation-Mapping/wiki)
 
 ### **My Meetings** 
-* [08/29/2023](https://github.com/AstrosDave/David-Menezes-Archive/wiki/08-29-2023-Meeting)
+* [08/29/2023](https://github.com/AstrosDave/David-Menezes-Archive/wiki/08%E2%80%9029%E2%80%9023-Meeting)
 * TBD
 * TBD
 * TBD
