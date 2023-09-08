@@ -13,6 +13,9 @@ Haystack Observatory invites all interested undergraduate students to apply for 
 
 Applications will next be made available starting on U.S. Thanksgiving in November 2023 for the summer program in 2024. The program extends from early June to mid August each year. People from groups under-represented in STEM fields are encouraged to apply. Undergraduate students eligible for this program must not have graduated prior to the start of the summer internship in June.
 
-### REU 4:
+### REU 4: [Cornell University Department of Astronomy REU](http://hosting.astro.cornell.edu/specialprograms/reu/)
+Students will work on individual research projects with Cornell faculty and research staff on a wide range of topic in in planetary science, exoplanets, design, building and testing novel cameras and superconducting detectors, spacecraft propulsion, cosmic explosions, fast radio bursts as probes of the intergalactic medium and pulsars to search for gravitational waves.
+
+In addition to conducting individual research projects, students will also participate in a series of group activities including lectures, roundtables and workshops. Depending on whether the program has an in person component and how long it is, students will also participate in one or two field trips.
 
 ### REU 5:
