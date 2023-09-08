@@ -18,4 +18,19 @@ Students will work on individual research projects with Cornell faculty and rese
 
 In addition to conducting individual research projects, students will also participate in a series of group activities including lectures, roundtables and workshops. Depending on whether the program has an in person component and how long it is, students will also participate in one or two field trips.
 
-### REU 5:
+### REU 5: [Maria Mitchell Association](https://www.mariamitchell.org/nsf-reu-internship-in-astronomy)
+For more than 60 years, the Maria Mitchell Association (MMA) has offered summer research opportunities in astronomy and astrophysics for students on the picturesque island of Nantucket. Each summer, six internship positions are available for qualified undergraduate astronomy and physics students through the [Research Experiences for Undergraduates (REU) program](https://www.nsf.gov/crssprgm/reu/), which is supported by a generous grant from the [National Science Foundation (NSF)](http://www.nsf.gov/).
+
+NSF-REU students at the MMA work on individualized research projects under the guidance of experienced astronomers. Some current areas of research include:
+
+* Exoplanets and Their Host Stars
+* Variable Stars
+* Star Formation and Star Clusters
+* Supernova Remnants
+* Black Holes and Quasars
+* Fast Radio Bursts (FRBs) and Their Host Galaxies
+* Galaxy Formation and Evolution
+* Dark Matter
+* Astrophysical Masers and Lasers
+* Software Development
+* History and Culture of Astronomy
