@@ -8,7 +8,10 @@ The SAO Summer Intern Program is a 10-week NSF Research Experience for Undergrad
 ### REU 2: [Harvard NSF Solar REU](https://pweb.cfa.harvard.edu/opportunities/graduate-undergraduate-programs/heassp-solar-physics-reu-program)
 Scientists from the Solar and Stellar X-Ray Group (SSXG) and the Solar, Stellar, and Planetary Group (SSP) at the Center for Astrophysics | Harvard & Smithsonian (CfA) will host undergraduate students from around the US. For 10 weeks these students will participate in cutting edge astronomical research about the Sun and the heliosphere, and learn the skills necessary for a successful scientific career. Projects range from data analysis to computer modeling to instrument building. Special seminars will be held to increase students' public speaking and computer programming skills. Students will learn from experience about scientific research and how to apply their academic work to real-world problems. Of course, some time will be devoted to exploring Cambridge, MA and the surrounding area. 
 
-### REU 3:
+### REU 3: [MIT Haystack REU's (Choose a project)](https://www.haystack.mit.edu/haystack-public-outreach/reu/)
+Haystack Observatory invites all interested undergraduate students to apply for our paid summer research positions in science, engineering, and computer science. Our REU program has been held for decades, and we have seen many of our student interns go on to rewarding careers in STEM research.
+
+Applications will next be made available starting on U.S. Thanksgiving in November 2023 for the summer program in 2024. The program extends from early June to mid August each year. People from groups under-represented in STEM fields are encouraged to apply. Undergraduate students eligible for this program must not have graduated prior to the start of the summer internship in June.
 
 ### REU 4:
 
