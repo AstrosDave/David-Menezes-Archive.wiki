@@ -2,6 +2,8 @@
 
 Also Meg has informed me that if I need any information on REU's like [IceCube Neutrino/Dark Matter Detector](https://en.wikipedia.org/wiki/IceCube_Neutrino_Observatory) (+ a couple other physics but astro tangential REU's) that I can reach out to them about those if you are interested.
 
+# [My Resume](https://www.dropbox.com/scl/fi/vl5g8p8r27im4oiissokg/Resume.pdf?rlkey=o2nwk6wrtmc1tswtfz3kheg5z&dl=0)
+
 ### REU 1: [Harvard Summer Intern REU](https://www.cfa.harvard.edu/opportunities/graduate-undergraduate-programs/reu-summer-intern-program)
 The SAO Summer Intern Program is a 10-week NSF Research Experience for Undergraduates (REU) internship where students take on an astrophysics research project with an SAO or Harvard scientist. Students are expected to work at the Harvard-Smithsonian Center for Astrophysics for the full duration of the program. We house our interns in Harvard's graduate student dormitory facilities.
 
