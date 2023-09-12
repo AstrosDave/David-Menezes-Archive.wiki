@@ -1,4 +1,6 @@
-# [My Resume](https://www.dropbox.com/scl/fi/vl5g8p8r27im4oiissokg/Resume.pdf?rlkey=o2nwk6wrtmc1tswtfz3kheg5z&dl=0)
+# REU Planning
+
+## [My Resume](https://www.dropbox.com/scl/fi/vl5g8p8r27im4oiissokg/Resume.pdf?rlkey=o2nwk6wrtmc1tswtfz3kheg5z&dl=0)
 
 ## [NSF Website for Astronomy REU's](https://www.nsf.gov/crssprgm/reu/list_result.jsp?unitid=5045)
 
