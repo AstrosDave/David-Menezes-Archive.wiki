@@ -6,7 +6,7 @@ To Do's:
 
 David:
 
-- [ ] Add REU's to list/include resume
+- [x] Add REU's to list/include resume
 
 Hugh:
 
