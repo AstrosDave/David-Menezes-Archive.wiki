@@ -14,7 +14,7 @@ Professors to ask recommendations from:
 * Professor Guthrie
 * Dr. Stephany Santos
 
-# Current REU List
+# Current REU List (Subject to Change!)
 
 ### REU 1: [Harvard Summer Intern REU](https://www.cfa.harvard.edu/opportunities/graduate-undergraduate-programs/reu-summer-intern-program)
 The SAO Summer Intern Program is a 10-week NSF Research Experience for Undergraduates (REU) internship where students take on an astrophysics research project with an SAO or Harvard scientist. Students are expected to work at the Harvard-Smithsonian Center for Astrophysics for the full duration of the program. We house our interns in Harvard's graduate student dormitory facilities.
