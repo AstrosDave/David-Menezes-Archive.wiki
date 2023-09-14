@@ -17,7 +17,3 @@ David:
 Hugh:
 
 - [ ] Look through Yasaman's data, and find a good starting point for David's data analysis work
-
-Images from Meeting:
-![](https://drive.google.com/file/d/1Ri8I2WrUvSlh0XVM3YPcjC52e__4Ba1F/view?usp=drive_link)
-![](https://drive.google.com/file/d/1mfKfsrL4Jb3ehqcN7WJDdPH-Y5Q3EEOa/view?usp=drive_link)
