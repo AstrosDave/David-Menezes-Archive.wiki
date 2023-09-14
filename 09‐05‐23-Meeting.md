@@ -10,5 +10,5 @@ David:
 
 Hugh:
 
-- [ ] Get data for photometric BLR RM project
+- [x] Get data for photometric BLR RM project
 
