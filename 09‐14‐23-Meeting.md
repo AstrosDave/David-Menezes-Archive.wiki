@@ -12,7 +12,7 @@ David:
 
 - [ ] read through [PyROA Github](https://github.com/FergusDonnan/PyROA)
 
-- [ ] skim [JAVELIN Github]{https://github.com/nye17/javelin}
+- [ ] skim [JAVELIN Github](https://github.com/nye17/javelin)
 
 Hugh:
 
