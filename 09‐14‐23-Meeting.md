@@ -17,3 +17,6 @@ David:
 Hugh:
 
 - [ ] Look through Yasaman's data, and find a good starting point for David's data analysis work
+
+### End Goals
+* See if R_Disk correlates with R_BLR (HBeta Grier 2017)
