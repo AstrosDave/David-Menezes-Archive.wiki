@@ -6,3 +6,14 @@ Lightcurve data for the 222 quasars in Homayouni+ 2019:
 
 I was also sent a .dat for Contamination ratios and also the script run to make figure 5 in Homayouni+ 2019:
 
+To Do's:
+
+David:
+
+- [ ] read through [PyROA Github](https://github.com/FergusDonnan/PyROA)
+
+- [ ] skim [JAVELIN Github]{https://github.com/nye17/javelin}
+
+Hugh:
+
+- [ ] Look through Yasaman's data, and find a good starting point for David's data analysis work
