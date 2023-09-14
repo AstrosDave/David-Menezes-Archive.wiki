@@ -10,5 +10,5 @@ This wiki is intended to keep my research meeting records each time one is held.
 * [09/14/2023](https://github.com/AstrosDave/David-Menezes-Archive/wiki/09%E2%80%9014%E2%80%9023-Meeting)
 
 
-### Current Project End Goals
+### End Goals
 * See if R_Disk correlates with R_BLR (HBeta Grier 2017)
