@@ -18,6 +18,7 @@ PyROA is a tool for modeling quasar light curves where the variability is descri
 
 ### JAVELIN Summary:
 - JAVELIN (Just Another Vehicle for Estimating Lags In Nuclei)
+
 We use the JAVELIN tool to model quasar variability using different covariance functions, and measure lags using either spectroscopic or photometric light curves and over a thin-disk model.
 
 # Post meeting to-do's:
