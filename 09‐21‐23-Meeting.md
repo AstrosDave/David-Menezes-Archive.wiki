@@ -6,7 +6,8 @@
 - Bring up Marco
 - CT Space Grant
 - Goldwater Scholarship
-- Other possible research grants/stipends?
+- Other possible research grants/stipends? Check deadlines for these
+- Check REU Deadlines (I will add this to a future to do list)
 
 ### PyROA Summary:
 PyROA is a tool for modeling quasar light curves where the variability is described using a running optimal average (ROA), and parameters are sampled using Monte Carlo techniques. Currently it has three main uses:
