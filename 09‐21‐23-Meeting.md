@@ -7,7 +7,7 @@
 - CT Space Grant
 - Goldwater Scholarship
 - Other possible research grants/stipends? Check deadlines for these
-- Check REU application Deadlines (I will add this to a future to do list as they become available)
+- Check [REU application](https://github.com/AstrosDave/David-Menezes-Archive/wiki/2024-REU-Planning) Deadlines (I will add this to a future to do list as they become available)
 
 ### PyROA Summary:
 [PyROA](https://github.com/FergusDonnan/PyROA) is a tool for modeling quasar light curves where the variability is described using a running optimal average (ROA), and parameters are sampled using Monte Carlo techniques. Currently it has three main uses:
