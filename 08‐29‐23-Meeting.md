@@ -1,5 +1,7 @@
 # Meeting Notes:
 
+![](https://media.tenor.com/oJ2F4Nroi7YAAAAC/ah-yes-the-negotiator-the-negotiator.gif)
+
 David
 - [X] Make sure you have a LCO account (I'll add you to the project).
 - Try exploring the LCO website.
