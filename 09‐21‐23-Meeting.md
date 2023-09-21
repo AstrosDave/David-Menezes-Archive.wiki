@@ -16,10 +16,9 @@
 - Inter-calibrating light curves from multiple telescopes, merging them into a single light curve.
 - Determining the time delay between images of lensed quasars, where the microlensing effects are also modeled.
 
-### JAVELIN Summary:
-- [JAVELIN](https://github.com/nye17/javelin) (Just Another Vehicle for Estimating Lags In Nuclei)
+### JAVELIN (Just Another Vehicle for Estimating Lags In Nuclei) Summary: 
 
-The JAVELIN tool is used to model quasar variability using different covariance functions, and measure lags using either spectroscopic or photometric light curves and over a thin-disk model.
+The [JAVELIN](https://github.com/nye17/javelin) tool is used to model quasar variability using different covariance functions, and measure lags using either spectroscopic or photometric light curves and over a thin-disk model.
 
 # Post meeting to-do's:
 ### _David_
