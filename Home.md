@@ -1,5 +1,7 @@
 # David Menezes's Research Wiki
 
+![](https://64.media.tumblr.com/8f960c7e2b7eb2201588ef2ea9c4516b/391d40e3c78fbcad-47/s540x810/fe0520f32dd9c1730e7872fc0d027a453e64d8a9.gif)
+
 This wiki is intended to keep my research meeting records each time one is held. All documents, updates, etc. will be be included for each date shown. Each meeting should include a summary at the top to give a quicker way of seeing any updates, as well as a task list displaying my next objectives.
 
 [Hugh's Wiki](https://github.com/ActualMonday/Reverberation-Mapping/wiki)
