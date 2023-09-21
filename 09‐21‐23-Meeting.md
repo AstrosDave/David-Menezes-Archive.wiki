@@ -17,7 +17,7 @@
 - Determining the time delay between images of lensed quasars, where the microlensing effects are also modeled.
 
 ### JAVELIN Summary:
-- [JAVELIN (Just Another Vehicle for Estimating Lags In Nuclei)](https://github.com/nye17/javelin)
+- [JAVELIN](https://github.com/nye17/javelin) (Just Another Vehicle for Estimating Lags In Nuclei)
 
 We use the JAVELIN tool to model quasar variability using different covariance functions, and measure lags using either spectroscopic or photometric light curves and over a thin-disk model.
 
