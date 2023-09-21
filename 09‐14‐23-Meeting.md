@@ -10,9 +10,9 @@ To Do's:
 
 David:
 
-- [ ] read through [PyROA Github](https://github.com/FergusDonnan/PyROA)
+- [x] read through [PyROA Github](https://github.com/FergusDonnan/PyROA)
 
-- [ ] skim [JAVELIN Github](https://github.com/nye17/javelin)
+- [x] skim [JAVELIN Github](https://github.com/nye17/javelin)
 
 Hugh:
 
