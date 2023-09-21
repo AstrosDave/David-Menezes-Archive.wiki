@@ -19,7 +19,7 @@
 ### JAVELIN Summary:
 - [JAVELIN](https://github.com/nye17/javelin) (Just Another Vehicle for Estimating Lags In Nuclei)
 
-We use the JAVELIN tool to model quasar variability using different covariance functions, and measure lags using either spectroscopic or photometric light curves and over a thin-disk model.
+The JAVELIN tool is used to model quasar variability using different covariance functions, and measure lags using either spectroscopic or photometric light curves and over a thin-disk model.
 
 # Post meeting to-do's:
 ### _David_
