@@ -1,5 +1,5 @@
 # Meeting Notes
-![](https://1.bp.blogspot.com/-hhW_fkx0rCw/X751sjVa-LI/AAAAAAAAk0M/he2uTZMpgqgl6BV_vAvBbISLll4Jzr6VwCLcBGAsYHQ/s620/VapidFreshCentipede-size_restricted.gif)
+![](https://1.bp.blogspot.com/-hhW_fkx0rCw/X751sjVa-LI/AAAAAAAAk0M/he2uTZMpgqgl6BV_vAvBbISLll4Jzr6VwCLcBGAsYHQ/w640-h270/VapidFreshCentipede-size_restricted.gif)
 - CT Space Grant
 - Goldwater Scholarship
 - Other possible research grants/stipends?
