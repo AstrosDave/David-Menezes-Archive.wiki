@@ -20,6 +20,15 @@
 
 The [JAVELIN](https://github.com/nye17/javelin) tool is used to model quasar variability using different covariance functions, and measure lags using either spectroscopic or photometric light curves and over a thin-disk model.
 
+# Materials for David!
+
+
+
+[Yasaman's data and codes for contamination](https://www.dropbox.com/scl/fo/3s98q75667s31ortk6a1w/h?rlkey=2529md5sxo0sda58jqvg32sfm&dl=0)
+
+[Yasaman's lightcurves and photometry](https://drive.google.com/drive/folders/1gv1F9bH7gEgxlN64iGSIHo0MgQOxSBkV?usp=share_link)
+
+
 # Post meeting to-do's:
 ### _David_
 - [ ] ...
