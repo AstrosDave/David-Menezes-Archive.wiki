@@ -1,4 +1,5 @@
 # Meeting Notes
+![](https://i.redd.it/ruczdgty99j81.gif)
 - CT Space Grant
 - Goldwater Scholarship
 - Other possible research grants/stipends?
