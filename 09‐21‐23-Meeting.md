@@ -4,7 +4,7 @@
 - Talk to Jon about this maybe? I have mentioned this to him vaguely in the past
 - Future class schedule for next semester and senior year
 - Bring up Marco
-- CT Space Grant
+- [CT Space Grant](https://ctspacegrant.org/apply)
 - [Goldwater Scholarship](https://goldwater.scholarsapply.org/) 
 - Other possible research grants/stipends? Check deadlines for these
 - Check [REU application](https://github.com/AstrosDave/David-Menezes-Archive/wiki/2024-REU-Planning) Deadlines (I will add this to a future to do list as they become available)
