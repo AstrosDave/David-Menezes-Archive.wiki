@@ -9,7 +9,7 @@
 - Other possible research grants/stipends?
 
 ### PyROA Summary:
--PyROA is a tool for modeling quasar light curves where the variability is described using a running optimal average (ROA), and parameters are sampled using Monte Carlo techniques. Currently it has three main uses:
+PyROA is a tool for modeling quasar light curves where the variability is described using a running optimal average (ROA), and parameters are sampled using Monte Carlo techniques. Currently it has three main uses:
 
 - Determining the time delay between light curves at different wavelengths.
 - Inter-calibrating light curves from multiple telescopes, merging them into a single light curve.
