@@ -10,14 +10,14 @@
 - Check REU application Deadlines (I will add this to a future to do list as they become available)
 
 ### PyROA Summary:
-PyROA is a tool for modeling quasar light curves where the variability is described using a running optimal average (ROA), and parameters are sampled using Monte Carlo techniques. Currently it has three main uses:
+[PyROA](https://github.com/FergusDonnan/PyROA) is a tool for modeling quasar light curves where the variability is described using a running optimal average (ROA), and parameters are sampled using Monte Carlo techniques. Currently it has three main uses:
 
 - Determining the time delay between light curves at different wavelengths.
 - Inter-calibrating light curves from multiple telescopes, merging them into a single light curve.
 - Determining the time delay between images of lensed quasars, where the microlensing effects are also modeled.
 
 ### JAVELIN Summary:
-- JAVELIN (Just Another Vehicle for Estimating Lags In Nuclei)
+- [JAVELIN (Just Another Vehicle for Estimating Lags In Nuclei)](https://github.com/nye17/javelin)
 
 We use the JAVELIN tool to model quasar variability using different covariance functions, and measure lags using either spectroscopic or photometric light curves and over a thin-disk model.
 
