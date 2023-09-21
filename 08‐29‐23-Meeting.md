@@ -1,4 +1,4 @@
-Meeting Notes:
+# Meeting Notes:
 
 David
 - [X] Make sure you have a LCO account (I'll add you to the project).
