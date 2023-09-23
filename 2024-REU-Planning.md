@@ -1,3 +1,5 @@
+![](https://y.yarn.co/25fb94fe-19cb-4563-bed7-5b5e57c6133d_text.gif)
+
 # Resources/Links
 
 ## [My Resume](https://www.dropbox.com/scl/fi/vl5g8p8r27im4oiissokg/Resume.pdf?rlkey=o2nwk6wrtmc1tswtfz3kheg5z&dl=0)
