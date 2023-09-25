@@ -1,10 +1,9 @@
-# Resources/Links
 
 ![](https://y.yarn.co/25fb94fe-19cb-4563-bed7-5b5e57c6133d_text.gif)
 
-## [My Resume](https://www.dropbox.com/scl/fi/vl5g8p8r27im4oiissokg/Resume.pdf?rlkey=o2nwk6wrtmc1tswtfz3kheg5z&dl=0)
-
-## [NSF Website for Astronomy REU's](https://www.nsf.gov/crssprgm/reu/list_result.jsp?unitid=5045)
+# Resources/Links
+* [My Resume](https://www.dropbox.com/scl/fi/vl5g8p8r27im4oiissokg/Resume.pdf?rlkey=o2nwk6wrtmc1tswtfz3kheg5z&dl=0)
+* [NSF Website for Astronomy REU's](https://www.nsf.gov/crssprgm/reu/list_result.jsp?unitid=5045)
 
 Also Meg has informed me that if I need any information on REU's like [IceCube Neutrino/Dark Matter Detector](https://en.wikipedia.org/wiki/IceCube_Neutrino_Observatory) (+ a couple other physics but astro tangential REU's) that I can reach out to them about those if you are interested.
 
