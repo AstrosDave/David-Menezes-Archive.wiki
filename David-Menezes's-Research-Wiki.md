@@ -1,4 +1,4 @@
-# David Menezes's Research Wiki
+# Home
 
 ![](https://64.media.tumblr.com/8f960c7e2b7eb2201588ef2ea9c4516b/391d40e3c78fbcad-47/s540x810/fe0520f32dd9c1730e7872fc0d027a453e64d8a9.gif)
 
