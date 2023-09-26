@@ -1,4 +1,4 @@
 # Meeting Notes
-![](https://64.media.tumblr.com/d2eb07db89a73a8a0b6f47c888ef8b91/e803fc548bc6dc1f-1e/s540x810/a27b7253a275e3865c8d7e7a3c571c34737c69b7.gif)
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fknowyourmeme.com%2Fphotos%2F1528437-prequel-memes&psig=AOvVaw0CAG82A1kEN9sC9Ys3Vrmj&ust=1695792900963000&source=images&cd=vfe&opi=89978449&ved=0CA8QjRxqFwoTCICsqv7Gx4EDFQAAAAAdAAAAABBg)
 
 - Currently preparing for E&M exam
