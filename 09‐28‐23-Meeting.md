@@ -12,3 +12,10 @@ Hugh's CVs
 [1 page](https://www.overleaf.com/7265987193mycwpwxhqgdk)
 
 [2 page](https://www.overleaf.com/4294697447kqyscjmpghnj)
+
+quick brag notes!
+
+* In research experience, mention experience working with both spectra and photometry (though we haven't quite gotten there with photometry yet!)
+* Don't need extensive descriptions if trying to fit in one page
+* Try to show off things that are most impressive as a Gen Z kid
+* definitely use latex for your resume
