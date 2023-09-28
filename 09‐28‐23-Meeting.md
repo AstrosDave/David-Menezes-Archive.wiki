@@ -3,3 +3,10 @@
 
 - Currently preparing for E&M exam
 - Also working on CT Space Grant "Essay"
+
+# Resume Blueprint
+![image](https://github.com/AstrosDave/David-Menezes-Archive/assets/71521661/2171340c-61f1-45c2-92bb-8daaf35cb76b)
+
+Hugh's CVs
+[1 page](https://www.overleaf.com/7265987193mycwpwxhqgdk)
+[2 page](https://www.overleaf.com/4294697447kqyscjmpghnj)
