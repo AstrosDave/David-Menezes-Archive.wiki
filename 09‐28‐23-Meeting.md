@@ -8,9 +8,8 @@
 ![image](https://github.com/AstrosDave/David-Menezes-Archive/assets/71521661/2171340c-61f1-45c2-92bb-8daaf35cb76b)
 
 # To Do's
-- [ ] Reach out to Jon and Lea about rec letters
-- [ ] Focus on exams
-- [ ] 
+- [x] Reach out to Jon and Lea about rec letters (We can discuss the new plans)
+- [x] Focus on exams
 
 Hugh's CVs
 
