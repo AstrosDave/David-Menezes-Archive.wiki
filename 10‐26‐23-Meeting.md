@@ -5,8 +5,8 @@
 - Studying for exams (chem & e&m) feeling confident!
 - I should have some more progress to show this Sunday (I'll share why I wasn't able to update this weekend!)
 - 2 plots to make: 
-* accretion disk lag (g to i) vs Hb lag, colored by % contamination
-* Hb lag - disk lag on x axis, and % contamination on y axis
+1. Accretion disk lag (g to i) vs Hb lag, colored by % contamination
+2. Hb lag - disk lag on x axis, and % contamination on y axis
 ## Links/Resources
 - [Grier Paper](https://ui.adsabs.harvard.edu/abs/2017ApJ...851...21G/abstract)
 - [Shen Paper](https://arxiv.org/abs/2305.01014)
