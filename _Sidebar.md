@@ -1,14 +1,14 @@
-## [Home](https://github.com/AstrosDave/David-Menezes-Archive/wiki)
+[HOME](https://github.com/AstrosDave/David-Menezes-Archive/wiki)
 
 ***
-## Planning Pages
+PLANNING PAGES
 
 [Photometric BL Project Page](https://github.com/AstrosDave/David-Menezes-Archive/wiki/Testing-Photometric-BL-Lags)
 
 [2024 REU Planning](https://github.com/AstrosDave/David-Menezes-Archive/wiki/2024-REU-Planning)
 
 ***
-## Resources
+RESOURCES
 
 [LCO Resources](https://github.com/AstrosDave/David-Menezes-Archive/wiki/LCO-Resources)
 
