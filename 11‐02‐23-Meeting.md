@@ -15,3 +15,9 @@ Read in the disk lags (hst_super_catalogue.dat)
 1. accretion disk lag (g to i) vs Hb lag, colored by % contamination 
 2. Hb lag - disk lag on x axis, and % contamination on y axis 
 
+To Do's:
+
+- [ ] Make plots (by Wednesday so we can meet Jon)
+- [ ] Touch base before so we "game plan" the paper possibility, grad app readiness stuff, so on.
+- [ ] Recheck the deadlines for REU's (and write them into REU page.)
+
