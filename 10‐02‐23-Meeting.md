@@ -2,4 +2,4 @@
 # Meeting Notes
 - Show progress on graphs (potentially complete them in the meeting or right after)
 - Potentially share some old python notebooks I have, to recycle for future application to projects
-- Thanks for the [recap summary page](https://github.com/AstrosDave/David-Menezes-Archive/wiki/Testing-Photometric-BL-Lags)!
+- Thanks for the [recap/project summary page](https://github.com/AstrosDave/David-Menezes-Archive/wiki/Testing-Photometric-BL-Lags)!
