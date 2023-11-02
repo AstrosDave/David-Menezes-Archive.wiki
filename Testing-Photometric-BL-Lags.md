@@ -1,3 +1,5 @@
+![](https://miro.medium.com/v2/resize:fit:960/1*geoLh6eLNR2jO9Y82rpF3w.gif)
+
 # Overarching Goals
 
 The most popular explanation for larger accretion disk sizes is that our light curves are contaminated (and thus somewhat driven) by emission from the further out BLR (by prominent broad lines, or diffuse emission). This is interesting as we generally use photometry to obtain continuum light curves representative of the accretion disk, but posit we must use spectroscopy to obtain emission line light curves given photometric filters generally take light in in a broad manner. If we were able to measure BLR lags with photometry, our surveys could become VASTLY cheaper, making reliable black hole masses also inexpensive, possibly enabling RM techniques for even higher redshifts! That means longer look-back-time, HUGE for galaxy evolution and really tails the look-back-time hype of JWST (obv not looking this deep, just exciting). Similarly we could really buff out and test the R-L relation. 
