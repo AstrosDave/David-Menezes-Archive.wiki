@@ -18,6 +18,6 @@ Read in the disk lags (hst_super_catalogue.dat)
 To Do's:
 
 - [ ] Make plots (by Wednesday so we can meet Jon)
-- [ ] Touch base before so we "game plan" the paper possibility, grad app readiness stuff, so on.
+- [ ] Touch base before so we "game plan" the paper possibility, grad app readiness stuff, so on. ([GAMEPLAN](https://docs.google.com/document/d/1LKY48p-j4xRaE1oMt5z1CYRkbB5sCPRE934-5yQ349k/edit?usp=sharing))
 - [ ] Recheck the deadlines for REU's (and write them into REU page.)
 
