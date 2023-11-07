@@ -15,6 +15,9 @@ Read in the disk lags (hst_super_catalogue.dat)
 1. accretion disk lag (g to i) vs Hb lag, colored by % contamination 
 2. Hb lag - disk lag on x axis, and % contamination on y axis 
 
+![image](https://github.com/AstrosDave/David-Menezes-Archive/assets/71521661/43348c26-449f-4fb3-960e-dbdcd79784a4)
+
+
 To Do's:
 
 - [ ] Make plots (by Wednesday so we can meet Jon)
