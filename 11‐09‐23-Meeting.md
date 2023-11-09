@@ -1,4 +1,4 @@
-Meme Gif
+![](https://media.tenor.com/1AF1iQ03gHAAAAAC/addition-to-mycollection-more-collection.gif)
 
 # Meeting Notes
 - Show Hugh the code section
