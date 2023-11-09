@@ -7,4 +7,4 @@
 - I can write a summary of the science to keep handy and amend to as we progress! (thought this would be super useful for a future paper!)
 - PHYS4096W is loosely confirmed for Fall 2024?
 - I'll learn more of the coding features on the repository- some are super useful and easy to use so far!
-- Three exams next week, and then I fly to 🇬🇷
+- Three exams next week, and then I fly to 🇬🇷 !!!
