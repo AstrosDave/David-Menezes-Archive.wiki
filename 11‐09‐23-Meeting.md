@@ -9,3 +9,6 @@
 - I'll learn more of the coding features on the repository- some are super useful and easy to use so far!
 - I am constantly checking for those REU deadlines! So far we're good!
 - Three exams next week, and then I fly to 🇬🇷 !!!
+
+# Post meeting to-do's:
+...
