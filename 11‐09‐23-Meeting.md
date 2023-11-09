@@ -12,3 +12,5 @@
 
 # Post meeting to-do's:
 ...
+- Look for R_phot (disk) ~= R_BLR
+- 
