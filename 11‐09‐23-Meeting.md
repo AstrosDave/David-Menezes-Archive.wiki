@@ -4,5 +4,7 @@
 - Show Hugh the code section
 - Plots are working now! (Anaconda was outdated on my iMac, hence the formatting issues!)
 - Lets talk about the science/concepts behind everything we've done so far
-- I can write a summary of this to keep handy and amend to as we progress!
+- I can write a summary of the science to keep handy and amend to as we progress! (thought this would be super useful for a future paper!)
 - PHYS4096W is loosely confirmed for Fall 2024?
+- I'll learn more of the coding features on the repository- some are super useful and easy to use so far!
+- Three exams next week, and then I fly to 🇬🇷
