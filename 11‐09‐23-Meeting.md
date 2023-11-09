@@ -1,7 +1,7 @@
 ![](https://media.tenor.com/1AF1iQ03gHAAAAAC/addition-to-mycollection-more-collection.gif)
 
 # Meeting Notes
-- Show Hugh the code section
+- Show Hugh the [code section](https://github.com/AstrosDave/David-Menezes-Archive/blob/main/Hugh's%20Version%20(Continuum%20Plotting).py)
 - Plots are working now! (Anaconda was outdated on my iMac, hence the formatting issues!)
 - Lets talk about the science/concepts behind everything we've done so far
 - I can write a summary of the science to keep handy and amend to as we progress! (thought this would be super useful for a future paper!)
