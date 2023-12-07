@@ -17,7 +17,8 @@ Professors to ask recommendations from:
 
 # Statement of Purpose
 
-In general, 1 or 2 page, one of the REU's was 1 paragraph.
+In general, 1 or 2 page, one of the REU's was 1 paragraph. 
+Write a statement for one uni and then modify the pertinent sections for others.
 
 # Current REU List (Subject to Change!)
 
