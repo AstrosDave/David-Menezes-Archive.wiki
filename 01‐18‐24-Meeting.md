@@ -12,3 +12,6 @@
 
 # To-do's
 - Bippityboppityboopity
+- Send Hugh REU material's
+- Hugh will look at Today or Tomorrow!
+
