@@ -7,7 +7,7 @@
 - Current classes!
 - More ideas for REUs
 - I have high hopes this semester will go great! (Maybe we can get to my paper!?)
-- Jon is my Prof this semester!!!! Yay!
+- Jon is my Prof this semester!!!! Yay! (Might ask him to bring Marco into the group)
 - We are now switching to Batman gifs until further notice :)
 
 # To-do's
