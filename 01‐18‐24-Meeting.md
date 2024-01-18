@@ -1,1 +1,1 @@
-Meeting Notes
+![](https://www.kotaku.com.au/wp-content/uploads/2018/09/01/zr0zjdx6mof0jlmia0ce.gif?quality=75&w=640&h=360&crop=1)
