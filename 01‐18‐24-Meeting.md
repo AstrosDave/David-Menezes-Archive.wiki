@@ -14,4 +14,6 @@
 - Bippityboppityboopity
 - Send Hugh REU material's
 - Hugh will look at Today or Tomorrow!
+- Research can take a pause till next meeting :)
+- 11:00 Wednesday's
 
