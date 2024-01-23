@@ -11,7 +11,6 @@
 - We are now switching to Batman gifs until further notice :)
 
 # To-do's
-- Bippityboppityboopity
 - Send Hugh REU material's
 - Hugh will look at Today or Tomorrow!
 - Research can take a pause till next meeting :)
