@@ -1,1 +1,10 @@
 ![](https://i.pinimg.com/originals/5e/88/cc/5e88cc6496dc8a846bf523e1644ecdff.gif)
+# Pre-Meeting
+* Made many major fixes on essay
+* All letter writers are ready to go!
+* Made [spreadsheet](https://docs.google.com/spreadsheets/d/11nPCBMAzWv6CLeonggnAme32GTJ0QH6ZDFuMBw2VY10/edit#gid=0) for organization purposes
+* All links for materials regarding REU apps will be kept in the spreadsheet :)
+* Classes are going well so far! Really enjoying cosmology
+* Might need to meet with Jon asap to discuss the research credit for this semester
+* Working on a python dictionary-esque organizer to keep all my previous py files all-in-one (I'll show this next meeting if I finish it!)
+* Lets work on that statement of purpose!!!
