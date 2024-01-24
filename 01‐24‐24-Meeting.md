@@ -7,4 +7,5 @@
 * Classes are going well so far! Really enjoying cosmology
 * Might need to meet with Jon asap to discuss the research credit for this semester
 * Working on a python dictionary-esque organizer to keep all my previous py files all-in-one (I'll show this next meeting if I finish it!)
+* Might apply for [these CLAS scholarships](https://clas.uconn.edu/scholarships/), we can discuss this if we have some extra time!
 * Lets work on that statement of purpose!!!
