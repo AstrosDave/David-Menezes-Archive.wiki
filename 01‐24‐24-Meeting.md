@@ -17,6 +17,7 @@
 * [Two-Page Resume](https://docs.google.com/document/d/1QOQr0yJPUHzAiZUjouGbP5R3viqnfPvPdpjDgosqpJU/edit)
 
 # Meeting Notes
+* Note: I will update the REU page asap with any info we discuss/might find useful to add to it!
 
 # Post-Meeting To-Do's
 - [ ] Submit all REU app materials (once we're all clear!)
