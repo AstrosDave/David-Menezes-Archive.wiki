@@ -7,7 +7,10 @@
 
 Also Meg has informed me that if I need any information on REU's like [IceCube Neutrino/Dark Matter Detector](https://en.wikipedia.org/wiki/IceCube_Neutrino_Observatory) (+ a couple other physics but astro tangential REU's) that I can reach out to them about those if you are interested.
 
-
+### Some Useful Links _(All in the spreadsheet!)_
+* [Resume](https://www.overleaf.com/project/65ab7143e5deb0c385881501)
+* [Statement of Purpose](https://docs.google.com/document/d/1QOQr0yJPUHzAiZUjouGbP5R3viqnfPvPdpjDgosqpJU/edit)
+* [Two-Page Resume](https://docs.google.com/document/d/1QOQr0yJPUHzAiZUjouGbP5R3viqnfPvPdpjDgosqpJU/edit)
 
 # Other Info
 Professors to ask recommendations from:
