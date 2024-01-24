@@ -20,3 +20,5 @@
 
 # Post-Meeting To-Do's
 - [ ] Submit all REU app materials (once we're all clear!)
+- [ ] Add research credit to my transcript
+- [ ] Continue our good ol' research!
