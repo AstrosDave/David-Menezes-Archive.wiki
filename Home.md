@@ -21,6 +21,7 @@ This wiki is intended to keep my research meeting records each time one is held.
 * [11/30/2023](https://github.com/AstrosDave/David-Menezes-Archive/wiki/11%E2%80%9030%E2%80%902023-Meeting)
 * [12/07/2023](https://github.com/AstrosDave/David-Menezes-Archive/wiki/12%E2%80%9007%E2%80%902023-Meeting)
 * [01/18/2024](https://github.com/AstrosDave/David-Menezes-Archive/wiki/01%E2%80%9018%E2%80%9024-Meeting)
+* [01/24/2024](https://github.com/AstrosDave/David-Menezes-Archive/wiki/01%E2%80%9024%E2%80%9024-Meeting)
 
 
 ### **Meetings with Jon+Hugh**
