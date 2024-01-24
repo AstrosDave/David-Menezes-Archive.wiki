@@ -19,3 +19,4 @@
 # Meeting Notes
 
 # Post-Meeting To-Do's
+[] Submit all REU app materials (once we're all clear!)
