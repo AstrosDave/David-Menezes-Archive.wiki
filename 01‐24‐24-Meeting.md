@@ -11,9 +11,10 @@
 * Working on a python dictionary-esque organizer to keep all my previous py files all-in-one (I'll show this next meeting if I finish it!)
 * Might apply for [these CLAS scholarships](https://clas.uconn.edu/scholarships/), we can discuss this if we have some extra time!
 * Lets work on that statement of purpose!!!
-## [Resume](https://www.overleaf.com/project/65ab7143e5deb0c385881501)
-## [Statement of Purpose](https://docs.google.com/document/d/1QOQr0yJPUHzAiZUjouGbP5R3viqnfPvPdpjDgosqpJU/edit)
-## [Two-Page Resume](https://docs.google.com/document/d/1QOQr0yJPUHzAiZUjouGbP5R3viqnfPvPdpjDgosqpJU/edit)
+### Useful Links
+* [Resume](https://www.overleaf.com/project/65ab7143e5deb0c385881501)
+* [Statement of Purpose](https://docs.google.com/document/d/1QOQr0yJPUHzAiZUjouGbP5R3viqnfPvPdpjDgosqpJU/edit)
+* [Two-Page Resume](https://docs.google.com/document/d/1QOQr0yJPUHzAiZUjouGbP5R3viqnfPvPdpjDgosqpJU/edit)
 
 # Meeting Notes
 
