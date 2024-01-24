@@ -2,7 +2,7 @@
 # Pre-Meeting
 * HUGE thank you for all the feedback!!! I read through all of it at this point (lets discuss!)
 * I think I have discovered the first ever [wormhole](https://www.youtube.com/watch?v=xvFZjo5PgG0&ab_channel=Duran) 😱
-* Made many major fixes on essay
+* Made many major fixes on resume
 * All letter writers are ready to go!
 * Made [spreadsheet](https://docs.google.com/spreadsheets/d/11nPCBMAzWv6CLeonggnAme32GTJ0QH6ZDFuMBw2VY10/edit#gid=0) for organization purposes
 * All links for materials regarding REU apps will be kept in the spreadsheet :)
