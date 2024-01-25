@@ -14,7 +14,7 @@
 ### Some Useful Links _(All in the spreadsheet!)_
 * [Resume](https://www.overleaf.com/project/65ab7143e5deb0c385881501)
 * [Statement of Purpose](https://docs.google.com/document/d/1QOQr0yJPUHzAiZUjouGbP5R3viqnfPvPdpjDgosqpJU/edit)
-* [Two-Page Resume](https://docs.google.com/document/d/1QOQr0yJPUHzAiZUjouGbP5R3viqnfPvPdpjDgosqpJU/edit)
+* [Two-Page CV](https://docs.google.com/document/d/1QOQr0yJPUHzAiZUjouGbP5R3viqnfPvPdpjDgosqpJU/edit)
 
 # Meeting Notes
 * Note: I will update the REU page asap with any info we discuss/might find useful to add to it!
