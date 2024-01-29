@@ -10,7 +10,7 @@ Also Meg has informed me that if I need any information on REU's like [IceCube N
 ### Some Useful Links _(All in the spreadsheet!)_
 * [Resume](https://www.overleaf.com/project/65ab7143e5deb0c385881501)
 * [Statement of Purpose](https://docs.google.com/document/d/1QOQr0yJPUHzAiZUjouGbP5R3viqnfPvPdpjDgosqpJU/edit)
-* [Two-Page Resume](https://docs.google.com/document/d/1QOQr0yJPUHzAiZUjouGbP5R3viqnfPvPdpjDgosqpJU/edit)
+* [Two-Page Resume](https://www.overleaf.com/read/qccgtrvndxym#927c07)
 
 # Other Info
 Professors to ask recommendations from:
