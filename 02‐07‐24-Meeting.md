@@ -1,7 +1,9 @@
 ![](https://media1.tenor.com/m/2KlMHVt2gRUAAAAC/batman-justice-league.gif)
 
-326
-363
+Finally finished the big REU apps 
+
+- 326
+- 363
 
 To Do:
 
