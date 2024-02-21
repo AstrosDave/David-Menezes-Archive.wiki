@@ -1,3 +1,4 @@
+![](https://i.redd.it/gm87y2qw3bl91.gif)
 From last meeting:
 - Look/alter code on lines 326 & 363
 - All REUs are all set now! Yippy!
