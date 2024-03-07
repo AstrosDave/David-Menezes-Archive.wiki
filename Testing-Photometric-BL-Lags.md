@@ -17,6 +17,31 @@ We'll generally make plots following this prescription.
 2. Hb lag - disk lag on x axis, and % contamination on y axis (likely only for sample with H&#946; contamination in the i-band)
 
 # Current Working Goals (~couple weeks timescales)
+
+
+**Concept Review**
+
+Just as some review here is an oral exam which covers AGN and reverberation mapping stuff! May help with the conceptual, but if you're ever lost please keep me posted, the conceptual is the most important part! [https://docs.google.com/presentation/d/1GR7RbJm5iaow4xUjmERA6CY6m1QCgOqU4m7Up2c4vyU/edit?usp=sharing](https://docs.google.com/presentation/d/1GR7RbJm5iaow4xUjmERA6CY6m1QCgOqU4m7Up2c4vyU/edit?usp=sharing)
+
+I'm gonna work on some gifs today that might help too.
+
+**Next Steps**
+
+It seems that emission line contamination _**doesn't**_ cause the $\tau_{disk} = \tau_{H\alpha}$ for H$\alpha$ (and similarly for MgII, $-\tau_{disk} \neq \tau_{MgII}$). Instead we should investigate the cases where $\tau{disk} \sim \tau{line}$, regardless of % contamination for that line, and check if there is contamination by some other line, or further simply check there spectra for interesting features where our filters would be placed.
+
+I'd say if you'd like, you could organize the code so you need to change less lines between tests by using if statements in the beginning or something (we can also work this out together if you aren't comfy with that yet).
+
+To get started we need to figure out which quasars have $\tau{disk} \sim \tau{line}$. Here are some things we should try:
+1. For i-contamination plots, plot a line y=x to see which points fall near the line. For g-contamination you can either plot y=-x, or multiply the disklags by -1, and plot y=x (to represent i to g scale, as opposed to g to i).
+2. To figure out which RMID's are closest, you can make a new list after applying the filters of the absolute value difference between the disk and line lags ... ex: [np.abs(disklag[i] - linelag[i] for i in range(0, len(disklag))]. After you've made this list you can sort that list from closest to furthest, and then apply the same sorting to the rmid list (and others too). I've done this before using [this stack exchange suggestion](https://stackoverflow.com/questions/11601961/sorting-multiple-lists-based-on-a-single-list-in-python) and it's much easier than it sounds, pinky promise.
+
+After this we can look at the contamination %'s and spectra of these RMID's. We have all the contamination %'s saved so we just need to figure out some easier way to display them (maybe plotting contamination % by the disklag/linelag difference. Or perhaps using Bokeh ([example below](https://demo.bokeh.org/movies)) to plot our contamination plots, and hovering over values will give rmid, and contamination info.
+![image](https://github.com/AstrosDave/David-Menezes-Archive/assets/71521661/17e88bc6-33b1-465c-9bbf-a85e720d7dbc).
+
+Here is a link to all the [spectral data](https://drive.google.com/drive/folders/12T55mGBoFUCJcEl5qtl7TzYJk9zrAmSn?usp=sharing) for these quasars from SDSS-RM (2020 around the time of the other measurements)
+
+# Completed working goals
+### 11/1/2023
 _May be hard to keep this up to date so DATE HERE (11/1/2023)_
 
 With the new make_contamination_z.py Hugh patched up, we now can plot the disk lag (photometric) vs H&#946; (spectroscopic) lag by contamination %. [Here are the files you'll need, in the "Needed Files Lag Comparison Plot"](https://drive.google.com/drive/folders/12T55mGBoFUCJcEl5qtl7TzYJk9zrAmSn?usp=drive_link). Here's a brief description of each.
