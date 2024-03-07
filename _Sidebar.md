@@ -10,7 +10,7 @@ PLANNING PAGES
 ***
 RESOURCES
 
-[Conceptual Resources]{https://github.com/AstrosDave/David-Menezes-Archive/wiki/Conceptual-Resources}
+[Conceptual Resources](https://github.com/AstrosDave/David-Menezes-Archive/wiki/Conceptual-Resources)
 
 [LCO Resources](https://github.com/AstrosDave/David-Menezes-Archive/wiki/LCO-Resources)
 
