@@ -25,9 +25,9 @@ Just as some review here is an oral exam which covers AGN and reverberation mapp
 
 I'm gonna work on some gifs today that might help too.
 
-**Next Steps**
+**Next Steps** (03/21/2024)
 
-It seems that emission line contamination _**doesn't**_ cause the $\tau_{disk} = \tau_{H\alpha}$ for H$\alpha$ (and similarly for MgII, $-\tau_{disk} \neq \tau_{MgII}$). Instead we should investigate the cases where $\tau{disk} \sim \tau{line}$, regardless of % contamination for that line, and check if there is contamination by some other line, or further simply check there spectra for interesting features where our filters would be placed.
+It seems that emission line contamination _**doesn't**_ cause the $\tau_{disk} = \tau_{H\alpha}$ for H&#945; (and similarly for MgII, $-\tau_{disk} \neq \tau_{MgII}$). Instead we should investigate the cases where $\tau{disk} \sim \tau{line}$, regardless of % contamination for that line, and check if there is contamination by some other line, or further simply check there spectra for interesting features where our filters would be placed.
 
 I'd say if you'd like, you could organize the code so you need to change less lines between tests by using if statements in the beginning or something (we can also work this out together if you aren't comfy with that yet).
 
