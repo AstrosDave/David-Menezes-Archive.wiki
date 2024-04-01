@@ -8,6 +8,7 @@ Discussion of how we test this is "white-boarded" in the [9/14/2023 Meeting](htt
 
 The most important plots we'll make will be for the **H&#946; contamination in the i-band**, since these sizes will be larger due to H&#946; which we have lags for. Since _g_ is bluer than _i_... 
 
+
 * **_g_-band** contamination _should_ mean **smaller** lags
 * **_i_-band** contamination _should_ mean **larger** lags
 
