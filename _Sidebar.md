@@ -16,3 +16,5 @@ RESOURCES
 
 [Tutorials](https://github.com/AstrosDave/David-Menezes-Archive/wiki/Tutorials)
 
+[BRIDGE](https://github.com/AstrosDave/David-Menezes-Archive/wiki/BRIDGE-Planning)
+
