@@ -17,6 +17,6 @@ $$
 
 So this will basically just set the bounds of our integral above:
 
-$$F_{phot} = \frac{\int_{\lambda_{1}}^{\lambda_{2}} F(\lambda)}{\lambda_2 - \lambda_1}$$
+$$F_{phot} = \frac{\int_{\lambda_{1}}^{\lambda_{2}} F(\lambda) d\lambda}{\lambda_2 - \lambda_1}$$
 
 So in order to do this for multiple epochs of for a given quasar, we'll need to write a function that takes an input spectra and a specified range of wavelength, and gives the photometry for that single epoch. Then we will just for-loop that function for each epoch of the quasar until we build a lightcurve.
