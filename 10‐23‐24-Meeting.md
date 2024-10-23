@@ -1,2 +1,2 @@
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fgifer.com%2Fde%2FTnwe&psig=AOvVaw2T3EBtv-_mmcbgTXRsRE0O&ust=1729741537205000&source=images&cd=vfe&opi=89978449&ved=0CBMQjRxqGAoTCOCuycLLo4kDFQAAAAAdAAAAABCXAQ)
+![](https://i.gifer.com/Tnwe.gif)
 # Meeting Notes
