@@ -11,7 +11,7 @@ Work on integrals for synthetic photometry
 
 1. Perturb the input spectra by uncertainty of spectra using np.random.normal(originalflux, uncertainty) for every flux in spectra.
 
-To get the spectra's uncertainty, the "IVAR" column in the fits file is inverse variance. Since variance is $\sigma^2$, the uncertainty at each pixel will be $1/\sqrt{IVAR}$.
+To get the spectra's uncertainty, the "IVAR" column in the fits file is inverse variance. Since variance is $\sigma^2$, the uncertainty at each pixel will be $1/\sqrt{\text{IVAR}}$.
 
 2. Plot these perturbed spectra, should look like a lil noise just around the original spectra
 3. Take the synthetic photometry for 500 MC iteration of perturbing this input spectra, and append to a list
