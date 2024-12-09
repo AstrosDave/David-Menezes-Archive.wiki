@@ -1,2 +1,15 @@
 ![](https://y.yarn.co/dfb5e316-cd3a-4f8a-b08f-8f70f68cc467_text.gif)
 # Objectives for the Week
+- Finish the Synthetic Photometry code before Wednesday
+- Upon completing the synthetic photometry try to obtain light curves
+- Start looking into additional REUs to apply to soon!
+
+## Current updates on my work
+- Read data code is working perfectly
+- Monte Carlo code worked when I tested it separately from the main synthetic photometry file
+- All plotting codes should work seamlessly when everything above is 100% working
+- I only have yet to test my light curve building function that we spoke about last meeting
+
+### What we should look over for 12/9's meeting
+- Make sure all my variables are working and that I am looping over the correct file directories
+- Ensure that my outputs for my defined functions are all sensical!!!
