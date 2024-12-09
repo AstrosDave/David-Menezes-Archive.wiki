@@ -4,7 +4,7 @@
 - Upon completing the synthetic photometry try to obtain light curves
 - Start looking into additional REUs to apply to soon!
 
-(Latest version of my code available here: https://github.com/AstrosDave/David-Menezes-Archive/blob/main/Synthetic%20Photometry)
+**(Latest version of my code available [here](https://github.com/AstrosDave/David-Menezes-Archive/blob/main/Synthetic%20Photometry))**
 
 ## Current updates on my work
 - Read data code is working perfectly
