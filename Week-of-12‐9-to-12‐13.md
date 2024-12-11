@@ -10,7 +10,7 @@
 - Read data code is working perfectly
 - Monte Carlo code worked when I tested it separately from the main synthetic photometry file
 - All plotting codes should work seamlessly when everything above is 100% working
-- I only have yet to test my light curve building function that we spoke about last meeting
+- I only have yet to test my light curve building function that we spoke about on last Wednesday's meeting
 
 ### What we looked over for 12/9's meeting
 - Make sure all my variables are working and that I am looping over the correct file directories
