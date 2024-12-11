@@ -13,8 +13,8 @@
 - I only have yet to test my light curve building function that we spoke about on last Wednesday's meeting
 
 ### What we looked over for 12/9's meeting
-- Make sure all my variables are working and that I am looping over the correct file directories
-- Ensure that my outputs for my defined functions are all sensical!!!
+- Made sure all my variables were working and that I was looping over the correct file directories
+- Ensured that my outputs for my defined functions were all sensical!!!
 
 ### What we should look over for 12/11's meeting
 - Ensure that the code is now complete
