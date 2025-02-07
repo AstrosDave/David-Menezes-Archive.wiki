@@ -1,9 +1,26 @@
-# Goals
-* list here
+# Overarching Progress
+### Where are we
+
+* Developed the synthetic flux code to have the Monte Carlo, and for-loop through the epochs to build light curves! (Probably needs a couple quick checks?)
+
+Post pic of the plot up here!
+
+
+
+### Where are we going?
+
+* Build lightcurves for a variety of synthetic filter widths, cracking down on when the variable signal is dominated by BLR.
+* Confirm we are happy with the lightcurves and cadence 
+* Run these lightcurves through PyROA
+  * Learn PyROA
+
+Need to at least start thinking about:
+* Research Note 
+* Grad Schools
 
 ## February
 
-Overarching goal
+Overarching goal:
 
 | Week/Meeting Day  | David Steps  | Hugh Steps  |
 |--:|--:|---|
@@ -14,6 +31,8 @@ Overarching goal
 
 ## March
 
+Overarching goal:
+
 | Week/Meeting Day  | David Steps  | Hugh Steps  |
 |--:|--:|---|
 | 6th  |   |   |
@@ -23,6 +42,8 @@ Overarching goal
 
 ## April
 
+Overarching goal:
+
 | Week/Meeting Day  | David Steps  | Hugh Steps  |
 |--:|--:|---|
 | 3rd  |   |   |
@@ -31,6 +52,8 @@ Overarching goal
 | 24th  |   |   |
 
 ## May
+
+Overarching goal:
 
 | Week/Meeting Day  | David Steps  | Hugh Steps  |
 |--:|--:|---|
