@@ -1,5 +1,5 @@
 # Overarching Progress
-### Where are we?
+## Where are we?
 
 * Developed the synthetic flux code to have the Monte Carlo, and for-loop through the epochs to build light curves! (Probably needs a couple quick checks?)
 
@@ -7,7 +7,7 @@ Post pic of the plot up here!
 
 
 
-### Where are we going?
+## Where are we going?
 
 * Build lightcurves for a variety of synthetic filter widths, cracking down on when the variable signal is dominated by BLR.
 * Confirm we are happy with the lightcurves and cadence 
