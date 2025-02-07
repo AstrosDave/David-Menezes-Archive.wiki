@@ -9,10 +9,16 @@ Post pic of the plot up here!
 
 ## Where are we going?
 
-* Build lightcurves for a variety of synthetic filter widths, cracking down on when the variable signal is dominated by BLR.
+* Build lightcurves for a variety of synthetic filter widths, cracking down on when the variable signal is dominated by BLR
+
 * Confirm we are happy with the lightcurves and cadence 
 * Run these lightcurves through PyROA
   * Learn PyROA
+
+Going into PyROA Check list:
+- [ ] Confirm we are happy with the lightcurves and cadence/uncertainties
+- [ ] Also create a lightcurve for the continuum (SDSS $g$-band)
+- [ ] Hugh create/find a PyROA tutorial
 
 Need to at least start thinking about:
 * Research Note 
