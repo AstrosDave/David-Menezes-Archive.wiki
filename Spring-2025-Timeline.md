@@ -18,6 +18,9 @@ Need to at least start thinking about:
 * Research Note 
 * Grad Schools
 
+You might like...
+[Using git to share aand update your repository between computers](https://uconn-my.sharepoint.com/:w:/g/personal/hugh_sharp_uconn_edu/Ef50E41bAFtEkJXIl2n1JYsBzyO5rczl2eOESaEIwH0TGA?e=bfXgBK)
+
 ## February
 
 Overarching goal:
