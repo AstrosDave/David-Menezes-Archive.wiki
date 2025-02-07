@@ -29,18 +29,18 @@ You might like...
 
 ## February
 
-Overarching goal:
+Overarching goal: Have lightcurve building solid, establishing really good organization. Remember we have many different emission features, the continuum to compare to, and many tested filter widths that all need lightcurves.
 
 | Week/Meeting Day  | David Steps  | Hugh Steps  |
 |--:|--:|---|
 | 7th  | create roadmap  | create roadmap  |
-| 13th  |   |   |
+| 13th  | Try making spectra plot with MC iterations overlayed  | Look into cadance being small?  |
 | 20th  |   |   |
 | 27th  |   |   |
 
 ## March
 
-Overarching goal:
+Overarching goal: PyROA learning / applying to a base case.
 
 | Week/Meeting Day  | David Steps  | Hugh Steps  |
 |--:|--:|---|
@@ -51,7 +51,7 @@ Overarching goal:
 
 ## April
 
-Overarching goal:
+Overarching goal: Apply PyROA to many filter widths and emission lines comfortably
 
 | Week/Meeting Day  | David Steps  | Hugh Steps  |
 |--:|--:|---|
@@ -62,7 +62,7 @@ Overarching goal:
 
 ## May
 
-Overarching goal:
+Overarching goal: Apply PyROA to many filter widths and emission lines comfortably (moving towards a research note).
 
 | Week/Meeting Day  | David Steps  | Hugh Steps  |
 |--:|--:|---|
