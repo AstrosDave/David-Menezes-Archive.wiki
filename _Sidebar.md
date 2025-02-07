@@ -5,7 +5,7 @@ PLANNING PAGES
 
 [Photometric BL Project Page](https://github.com/AstrosDave/David-Menezes-Archive/wiki/Testing-Photometric-BL-Lags)
 
-[2024 REU Planning](https://github.com/AstrosDave/David-Menezes-Archive/wiki/2024-REU-Planning)
+[2024/2025 REU Planning](https://github.com/AstrosDave/David-Menezes-Archive/wiki/2024-REU-Planning)
 
 ***
 RESOURCES
