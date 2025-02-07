@@ -1,5 +1,5 @@
 # Overarching Progress
-### Where are we
+### Where are we?
 
 * Developed the synthetic flux code to have the Monte Carlo, and for-loop through the epochs to build light curves! (Probably needs a couple quick checks?)
 
