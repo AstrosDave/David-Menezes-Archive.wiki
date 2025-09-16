@@ -97,7 +97,7 @@ Welcome to my PhD applications tracker. This page organizes the schools and prog
 
 ---
 
-![alt](https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Harvard_University_logo.svg/2560px-Harvard_University_logo.svg.png)
+![alt](https://upload.wikimedia.org/wikipedia/commons/9/97/Harvard-logo_fn55ow6r4uvo1b5prjxvnfb2l.jpg)
 ## 🏫 Harvard University
 
 ### Program: PhD in Example
