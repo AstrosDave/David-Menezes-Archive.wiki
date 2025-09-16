@@ -74,6 +74,50 @@ Welcome to my PhD applications tracker. This page organizes the schools and prog
 
 ---
 
+## 🏫 Northeastern University
+
+### Program: PhD in Example
+- **Application Deadline:**  
+- **Faculty of Interest:**  
+- **Research Fit:**  
+- **Funding Info:**  
+- **Notes:**  
+
+---
+
+## 🏫 Tufts University
+
+### Program: PhD in Example
+- **Application Deadline:**  
+- **Faculty of Interest:**  
+- **Research Fit:**  
+- **Funding Info:**  
+- **Notes:**  
+
+---
+
+## 🏫 Harvard University
+
+### Program: PhD in Example
+- **Application Deadline:**  
+- **Faculty of Interest:**  
+- **Research Fit:**  
+- **Funding Info:**  
+- **Notes:**  
+
+---
+
+## 🏫 UMASS Amherst
+
+### Program: PhD in Example
+- **Application Deadline:**  
+- **Faculty of Interest:**  
+- **Research Fit:**  
+- **Funding Info:**  
+- **Notes:**  
+
+---
+
 # ✅ Application Progress
 - [ ] Draft Statement of Purpose  
 - [ ] Update CV  
