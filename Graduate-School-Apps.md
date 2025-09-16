@@ -46,16 +46,24 @@ Welcome to my PhD applications tracker. This page organizes the schools and prog
 
 ---
 
+![alt](https://paulvanderlaken.com/wp-content/uploads/2017/09/logo-mit.jpg?w=793&h=244&crop=1)
 ## 🏫 Massachusetts Institute of Technology
 
-### Program: PhD in Example
+### Program: [PhD in Physics](https://oge.mit.edu/programs/physics/)
 - **Application Deadline:**  
 - **Faculty of Interest:**  
 - **Research Fit:**  
 - **Funding Info:**  
 - **Notes:**  
 
-### Program: PhD in Example
+### Program: [PhD in Mechanical Engineering](https://oge.mit.edu/programs/mechanical-engineering/)
+- **Application Deadline:**  
+- **Faculty of Interest:**  
+- **Research Fit:**  
+- **Funding Info:**  
+- **Notes:**  
+
+### Program: [PhD in Electrical Engineering](https://oge.mit.edu/programs/electrical-engineering-and-computer-science/)
 - **Application Deadline:**  
 - **Faculty of Interest:**  
 - **Research Fit:**  
