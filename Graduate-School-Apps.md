@@ -6,14 +6,55 @@ Welcome to my PhD applications tracker. This page organizes the schools and prog
 
 ## 🏫 Boston University 
 
-### Program: PhD in Political Science
+### Program: [PhD in Physics](https://www.bu.edu/physics/graduate-program/graduate-program-admissions/)
 - **Application Deadline:**  
 - **Faculty of Interest:**  
 - **Research Fit:**  
 - **Funding Info:**  
 - **Notes:**  
 
-### Program: PhD in Public Policy
+### Program: [PhD in Systems Engineering](https://www.bu.edu/eng/academics/explore-degree-programs/phd-in-systems-engineering-se/)
+- **Application Deadline:**  
+- **Faculty of Interest:**  
+- **Research Fit:**  
+- **Funding Info:**  
+- **Notes:**  
+
+### Program: [PhD in Computer Engineering](https://www.bu.edu/eng/academics/explore-degree-programs/phd-in-computer-engineering/)
+- **Application Deadline:**  
+- **Faculty of Interest:**  
+- **Research Fit:**  
+- **Funding Info:**  
+- **Notes:**  
+
+### Program: [PhD in Electrical Engineering](https://www.bu.edu/eng/academics/explore-degree-programs/phd-in-electrical-engineering/)
+- **Application Deadline:**  
+- **Faculty of Interest:**  
+- **Research Fit:**  
+- **Funding Info:**  
+- **Notes:**  
+
+### Program: [PhD in Mechanical Engineering](https://www.bu.edu/eng/academics/explore-degree-programs/phd-in-meche/)
+- **Application Deadline:**  
+- **Faculty of Interest:**  
+- **Research Fit:**  
+- **Funding Info:**  
+- **Notes:**  
+
+
+
+---
+
+## 🏫 Massachusetts Institute of Technology
+
+### Program: PhD in Example
+- **Application Deadline:**  
+- **Faculty of Interest:**  
+- **Research Fit:**  
+- **Funding Info:**  
+- **Notes:**  
+
+### Program: PhD in Example
 - **Application Deadline:**  
 - **Faculty of Interest:**  
 - **Research Fit:**  
@@ -22,27 +63,9 @@ Welcome to my PhD applications tracker. This page organizes the schools and prog
 
 ---
 
-## 🏫 Example Institute of Technology
+## 🏫 Boston College
 
-### Program: PhD in Computer Science
-- **Application Deadline:**  
-- **Faculty of Interest:**  
-- **Research Fit:**  
-- **Funding Info:**  
-- **Notes:**  
-
-### Program: PhD in Data Science
-- **Application Deadline:**  
-- **Faculty of Interest:**  
-- **Research Fit:**  
-- **Funding Info:**  
-- **Notes:**  
-
----
-
-## 🏫 State University of Example
-
-### Program: PhD in Sociology
+### Program: PhD in Example
 - **Application Deadline:**  
 - **Faculty of Interest:**  
 - **Research Fit:**  
