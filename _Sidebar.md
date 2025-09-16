@@ -3,6 +3,8 @@
 ***
 PLANNING PAGES
 
+[Grad Programs](https://github.com/AstrosDave/David-Menezes-Archive/wiki/Graduate-School-Apps)
+
 [Roadmap](https://github.com/AstrosDave/David-Menezes-Archive/wiki/Spring-2025-Timeline)
 
 [Photometric BL Project Page](https://github.com/AstrosDave/David-Menezes-Archive/wiki/Testing-Photometric-BL-Lags)
