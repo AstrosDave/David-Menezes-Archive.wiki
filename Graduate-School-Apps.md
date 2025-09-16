@@ -72,9 +72,9 @@ Welcome to my PhD applications tracker. This page organizes the schools and prog
 
 ---
 
+![alt](https://1000logos.net/wp-content/uploads/2022/10/Boston-College-Logo.jpg)
 ## 🏫 Boston College
 
-![alt](https://1000logos.net/wp-content/uploads/2022/10/Boston-College-Logo.jpg)
 ### [Program: PhD in Physics](https://www.bc.edu/content/bc-web/schools/morrissey/departments/physics/graduate.html)
 - **Application Deadline:**  
 - **Faculty of Interest:**  
