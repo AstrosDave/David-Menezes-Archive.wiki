@@ -86,7 +86,21 @@ Welcome to my PhD applications tracker. This page organizes the schools and prog
 
 ## 🏫 Northeastern University
 
-### Program: PhD in Example
+### Program: [PhD in Physics](https://catalog.northeastern.edu/graduate/science/physics/physics-phd/)
+- **Application Deadline:**  
+- **Faculty of Interest:**  
+- **Research Fit:**  
+- **Funding Info:**  
+- **Notes:**  
+
+### Program: [PhD in Electrical Engineering](https://catalog.northeastern.edu/graduate/science/physics/physics-phd/)
+- **Application Deadline:**  
+- **Faculty of Interest:**  
+- **Research Fit:**  
+- **Funding Info:**  
+- **Notes:**  
+
+### Program: [PhD in Mechanical Engineering](https://catalog.northeastern.edu/graduate/science/physics/physics-phd/)
 - **Application Deadline:**  
 - **Faculty of Interest:**  
 - **Research Fit:**  
