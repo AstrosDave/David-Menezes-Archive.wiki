@@ -127,6 +127,6 @@ Welcome to my PhD applications tracker. This page organizes the schools and prog
 ---
 
 # 📑 Resources
-- GRE / TOEFL requirements  
+- GRE requirements  
 - Writing samples  
 - Notes on fit & research goals
