@@ -4,8 +4,8 @@ Welcome to my PhD applications tracker. This page organizes the schools and prog
 
 ---
 
-## 🏫 Boston University 
 ![alt](https://upload.wikimedia.org/wikipedia/commons/3/31/Boston_University_wordmark.svg)
+## 🏫 Boston University 
 
 ### Program: [PhD in Physics (Offers a few different programs)](https://www.bu.edu/physics/graduate-program/graduate-program-admissions/)
 - **Application Deadline:**  
