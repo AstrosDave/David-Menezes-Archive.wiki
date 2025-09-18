@@ -84,6 +84,7 @@ Welcome to my PhD applications tracker. This page organizes the schools and prog
 
 ---
 
+![alt](https://www.underconsideration.com/brandnew/archives/northeastern_university_logo_before_after.png)
 ## 🏫 Northeastern University
 
 ### Program: [PhD in Physics](https://catalog.northeastern.edu/graduate/science/physics/physics-phd/)
