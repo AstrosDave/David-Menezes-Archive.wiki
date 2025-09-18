@@ -29,14 +29,14 @@ Welcome to my PhD applications tracker. This page organizes the schools and prog
 - **Notes:**  
 
 ### Program: [PhD in Electrical Engineering](https://www.bu.edu/eng/academics/explore-degree-programs/phd-in-electrical-engineering/)
-- **Application Deadline:**  
+- **Application Deadline: December 15**  
 - **Faculty of Interest:**  
 - **Research Fit:**  
 - **Funding Info:**  
 - **Notes:**  
 
 ### Program: [PhD in Mechanical Engineering](https://www.bu.edu/eng/academics/explore-degree-programs/phd-in-meche/)
-- **Application Deadline:**  
+- **Application Deadline: December 15**  
 - **Faculty of Interest:**  
 - **Research Fit:**  
 - **Funding Info:**  
