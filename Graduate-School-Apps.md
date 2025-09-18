@@ -8,21 +8,21 @@ Welcome to my PhD applications tracker. This page organizes the schools and prog
 ## 🏫 Boston University 
 
 ### Program: [PhD in Physics (Offers a few different programs)](https://www.bu.edu/physics/graduate-program/graduate-program-admissions/)
-- **Application Deadline:**  
+- **Application Deadline: December 15**  
 - **Faculty of Interest:**  
 - **Research Fit:**  
 - **Funding Info:**  
 - **Notes:**  
 
 ### Program: [PhD in Systems Engineering](https://www.bu.edu/eng/academics/explore-degree-programs/phd-in-systems-engineering-se/)
-- **Application Deadline:**  
+- **Application Deadline: December 15**  
 - **Faculty of Interest:**  
 - **Research Fit:**  
 - **Funding Info:**  
 - **Notes:**  
 
 ### Program: [PhD in Computer Engineering](https://www.bu.edu/eng/academics/explore-degree-programs/phd-in-computer-engineering/)
-- **Application Deadline:**  
+- **Application Deadline: December 15**  
 - **Faculty of Interest:**  
 - **Research Fit:**  
 - **Funding Info:**  
