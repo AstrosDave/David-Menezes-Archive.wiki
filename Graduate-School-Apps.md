@@ -110,6 +110,7 @@ Welcome to my PhD applications tracker. This page organizes the schools and prog
 
 ---
 
+![alt](https://brand.tufts.edu/sites/g/files/lrezom786/files/styles/large/public/2022-09/Tufts-logo-4c_5.jpg?itok=pQ14NYSX)
 ## 🏫 Tufts University
 
 ### Program: PhD in Example
