@@ -120,19 +120,7 @@ Welcome to my PhD applications tracker. This page organizes the schools and prog
 
 ---
 
-![alt]()
 ## 🏫 Harvard University
-
-### Program: PhD in Example
-- **Application Deadline:**  
-- **Faculty of Interest:**  
-- **Research Fit:**  
-- **Funding Info:**  
-- **Notes:**  
-
----
-
-## 🏫 UMASS Amherst
 
 ### Program: PhD in Example
 - **Application Deadline:**  
