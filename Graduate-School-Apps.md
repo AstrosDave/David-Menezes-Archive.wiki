@@ -125,7 +125,21 @@ Welcome to my PhD applications tracker. This page organizes the schools and prog
 ![alt](https://i.pinimg.com/474x/43/ef/35/43ef35e04d5d830e2b7f873b7ce15391.jpg)
 ## 🏫 Harvard University
 
-### Program: PhD in Example
+### Program: [PhD in Applied Physics](https://gsas.harvard.edu/program/applied-physics)
+- **Application Deadline:**  
+- **Faculty of Interest:**  
+- **Research Fit:**  
+- **Funding Info:**  
+- **Notes:**  
+
+### Program: [PhD in Electrical Engineering](https://gsas.harvard.edu/program/electrical-engineering)
+- **Application Deadline:**  
+- **Faculty of Interest:**  
+- **Research Fit:**  
+- **Funding Info:**  
+- **Notes:**  
+
+### Program: [PhD in Physics](https://gsas.harvard.edu/program/physics)
 - **Application Deadline:**  
 - **Faculty of Interest:**  
 - **Research Fit:**  
