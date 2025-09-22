@@ -94,14 +94,14 @@ Welcome to my PhD applications tracker. This page organizes the schools and prog
 - **Funding Info:**  
 - **Notes:**  
 
-### Program: [PhD in Electrical Engineering](https://catalog.northeastern.edu/graduate/science/physics/physics-phd/)
+### Program: [PhD in Electrical Engineering](https://catalog.northeastern.edu/graduate/engineering/electrical-computer/electrical-engineering-phd/)
 - **Application Deadline:**  
 - **Faculty of Interest:**  
 - **Research Fit:**  
 - **Funding Info:**  
 - **Notes:**  
 
-### Program: [PhD in Mechanical Engineering](https://catalog.northeastern.edu/graduate/science/physics/physics-phd/)
+### Program: [PhD in Mechanical Engineering](https://catalog.northeastern.edu/graduate/engineering/mechanical-industrial/mechanical-engineering-phd/)
 - **Application Deadline:**  
 - **Faculty of Interest:**  
 - **Research Fit:**  
