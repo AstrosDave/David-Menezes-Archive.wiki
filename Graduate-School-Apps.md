@@ -120,6 +120,20 @@ Welcome to my PhD applications tracker. This page organizes the schools and prog
 - **Funding Info:**  
 - **Notes:**  
 
+### Program: [PhD in Electrical and Computer Engineering](https://asegrad.tufts.edu/program/electrical-and-computer-engineering-doctorate?utm_source=tuftsedu&utm_medium=website&utm_campaign=graduate-program-form)
+- **Application Deadline:**  
+- **Faculty of Interest:**  
+- **Research Fit:**  
+- **Funding Info:**  
+- **Notes:**  
+
+### Program: [PhD in Mechanical Engineering](https://asegrad.tufts.edu/program/mechanical-engineering-doctorate?utm_source=tuftsedu&utm_medium=website&utm_campaign=graduate-program-form)
+- **Application Deadline:**  
+- **Faculty of Interest:**  
+- **Research Fit:**  
+- **Funding Info:**  
+- **Notes:**  
+
 ---
 
 ![alt](https://i.pinimg.com/474x/43/ef/35/43ef35e04d5d830e2b7f873b7ce15391.jpg)
