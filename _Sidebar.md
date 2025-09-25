@@ -3,7 +3,7 @@
 ***
 PLANNING PAGES
 
-[Fall 2025 Goals]9https://github.com/AstrosDave/David-Menezes-Archive/wiki/Fall-2025-Goals)
+[Fall 2025 Goals](https://github.com/AstrosDave/David-Menezes-Archive/wiki/Fall-2025-Goals)
 
 [Grad Programs](https://github.com/AstrosDave/David-Menezes-Archive/wiki/Graduate-School-Apps)
 
