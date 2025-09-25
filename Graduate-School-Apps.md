@@ -1,4 +1,4 @@
-# Grad School/PhD Applications Wiki
+# Grad School/PhD Applications
 
 Welcome to my PhD applications tracker. This page organizes the schools and programs I’m applying to, with details for each.
 
