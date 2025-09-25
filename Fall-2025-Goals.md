@@ -9,6 +9,11 @@ Here is a planning page with some of Hugh's notes on structure! [https://github.
 ## Grad Applications
 Click [here](https://github.com/AstrosDave/David-Menezes-Archive/wiki/Graduate-School-Apps) to view the graduate school planning page
 - 4 Programs @ Boston University
+- 3 Programs @ Tufts University
+- 3 Programs @ Northeastern Univsersity
+- 1 Program @ Boston College
+- 3 Programs @ MIT
+- 3 Programs @ Harvard
 
 ## Currrent Research
 Finalizing our light curves using PyROA and wrapping up our results to include in my research thesis
