@@ -4,6 +4,8 @@
 ## Research Thesis
 Click [here](https://www.overleaf.com/read/jfwvhzkytcnf#9b4bfe) to view latest updates on the paper (editing links have been sent to authorized editors already, this is just to view the document)
 
+Here is a planning page with some of Hugh's notes on structure! [https://github.com/AstrosDave/David-Menezes-Archive/wiki/Research-Thesis-Planning](https://github.com/AstrosDave/David-Menezes-Archive/wiki/Research-Thesis-Planning)
+
 ## Grad Applications
 Click [here](https://github.com/AstrosDave/David-Menezes-Archive/wiki/Graduate-School-Apps) to view the graduate school planning page
 
