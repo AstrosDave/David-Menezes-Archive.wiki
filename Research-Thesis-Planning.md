@@ -1,2 +1,48 @@
 # Research Thesis Structure
-Here's some notes on structuring the sections of your thesis! I am going to assume we'll follow the typical section structure of a paper, being **Abstract**
+Here's some notes on structuring the sections of your thesis! I am going to assume we'll follow the typical section structure of a paper, being **Abstract**, **Introduction**, **Data**, **Analysis/Results**, **Discussion**, **Summary**. Depending on how the narrative develops these may become flexible, but these include the necessary talking points. Of course your thesis won't be as long as a paper, so don't worry about each sections length, but worry whether they feel complete! This also means for my descriptions you just need to make sure they are addressed, not necessarily expounded upon.
+
+### Abstract
+This will be the summary of your work. First sentence or so will introduce the problem with a hook. After you'll describe your approach to answering this problem, methods and data. Then comment on only your most key results. Lastly, discuss the future implications of your findings in the context of the field.
+
+### Introduction
+Your goal is to bring the reader up to speed with your topic when paper writing, but this is YOUR thesis so feel free to include more details you would like for those who would read it. You'll only end the intro by alluding to what you are going to do, the intro should serve to pose the problem you're aiming to shed light on.
+
+* First paragraph, start very general and set the stage. For you, this can be defining what a quasar/AGN is (They are interchangeable terms, but not every galaxy center is "active" enough to be a quasar/AGN), but certainly you'll have to define the BLR. You could also include how the BLRs scale can be used in measuring black hole mass to bring your topic more significance. 
+
+* After this you'll need to define reverberation mapping, and how it is our primary method of measuring scale in the AGN complex. Feel free to paraphrase discussion from pretty much any RM paper, including mine. Find your favorite bits from a bunch of sources and make them your own. Probably also discuss the difference between continuum-RM, and Broad Line RM
+
+* After defining RM, you'll need to make the distinction between using photometry and spectroscopy. Historically photometry has only been used for continuum-RM, and may include too much noise from the continuum to map the location of broad emission features.
+
+* Then you can bring up how continuum-RM photometry often will avoid BLR contamination when making insights on the accretion disk as the size measured would be larger, influenced by the further out BLR. Conversely, this raises the question which we seek to answer. Can contamination be significant enough that photometric RM can accurately recover BLR lags? Discuss the advantages, especially in the context of ever increasing time-domain observation (we'll have SO much more AGN time domain observations with Rubin and Roman on the horizon)
+
+* Lastly close out the intro by BRIEFLY alluding to how you'll test this, and define your sections. (i.e. "In section 2, we will discuss the data blah blah blah. In section 3, etc.")
+
+### Data
+Every paper has a data section no matter what they study, so this should be easy to comprehend. Just describe where you got the data from. (This would include lags from Homayouni2019, Grier2017, and Shen2019. Quasar properties from Shen2017. Quasar spectra from the SDSS-RM survery DR18 paper, and current on going SDSS V campaign).
+
+* Discuss where you got the data, and give a little context on how that data was obtained. Probably can split paragraphs for the continuum lags, BLR lags, and quasar properties. Perhaps another paragrpah somewhere in there for contamination % which we also obtained from Homayouni2019, but you'll need to define it for sure since it's important for your work. Since I've provided much of the data, we can discuss more in a meeting on this narrative, but most of it is the same as my published paper [https://iopscience.iop.org/article/10.3847/1538-4357/ad0cea](https://iopscience.iop.org/article/10.3847/1538-4357/ad0cea) so feel free to paraphrase me!
+
+* Figures in this section caaaan be included, but will usually be for the purpose of contextualizing your sample. brain storm yourself here! If you come up with a figure to convey why your data are useful towards your problem run with it!
+
+### Analysis/Results
+This section is kinda like a methodology section, but you'll also include the immediate results of your methods, and expound upon them in the next section, the discussion. You have both looking for disk lag and BLR lag correlations in higher contamination %, as well as our current working goal of testing filter width for synthetic photometric BLR lags. These will likely make up the 2 subsections.
+
+* Show, and then tell. What I mean by this is after describing the methods of your testing, reference your figure demonstrating what you've done before contextualizing the result. This allows the reader to take in your plots and then read your contextualization.
+
+* Show all of your contamination % plots
+
+* We'll come up with plots for our current test! I'm currently thinking lag_measured_with_spectra - lag_synthetic_phot (how far off your result is from the known value) vs. synthetic Hb filter width. 
+
+### Discussion
+Now you will talk about the greater implication of your findings. This section may be shorter than that of a paper since you are technically not publishing if you like, but should definitely convey what your findings entail! 
+
+* Discuss the significance of each of your results. If they weren't significant, raise potential reasons why, or at least allude to it's need for better understanding. We REALLY don't understand the exact nature of how contamination influences disk lags for example, and your disk lag vs BLR lag colored by contamination% reflects this. We know it needs to be avoided, but it is not simply contamination % which drives photometric RM to be reflective of the BLR. 
+
+* The above point also means that the second part of your project would ideally be done on multiple objects/emission features. Addressing this somewhere will give your work a direction for future exploration, and convey your depth of thought on the topic.
+
+* Whatever we find in your second part, expound upon, and whether or not this will be useful for Rubin or Roman. Maybe our filters would need to be way too small, raising a need for smaller filters or more modular filter design in the future!
+
+### Summary/Conclusion
+Take us home! By this point you have said all you can say, congrats! You'll simply restate your key findings more succinctly, and discuss the future of this work. Stuff you've already said, just more concise and focused. This will be by far your shortest section, and shouldn't intimidate you. Just write about what you already have and wrap it up! 
+
+ 
