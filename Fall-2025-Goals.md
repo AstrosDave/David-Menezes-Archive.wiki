@@ -1,4 +1,6 @@
 # David's goals/objectives for Fall 2025
+![alt](https://media.licdn.com/dms/image/v2/C4E12AQGlEMvfGowvTQ/article-cover_image-shrink_600_2000/article-cover_image-shrink_600_2000/0/1583957239400?e=2147483647&v=beta&t=AxAf2MSfZXhmaYmMPwqrHvWBH_MG_nxrgpaU0BrLLgw)
+
 ## Research Thesis
 Click [here](https://www.overleaf.com/read/jfwvhzkytcnf#9b4bfe) to view latest updates on the paper (editing links have been sent to authorized editors already, this is just to view the document)
 
