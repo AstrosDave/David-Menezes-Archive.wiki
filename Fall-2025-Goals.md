@@ -10,6 +10,7 @@ Here is a planning page with some of Hugh's notes on structure! [https://github.
 Click [here](https://github.com/AstrosDave/David-Menezes-Archive/wiki/Graduate-School-Apps) to view the graduate school planning page
 
 ## Currrent Research
+Finalizing our light curves using PyROA and wrapping up our results to include in my research thesis
 
 ## NSF Graduate Research Fellow Grant Application
 - [Link to the site](https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program)
