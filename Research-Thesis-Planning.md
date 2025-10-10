@@ -24,6 +24,34 @@ Every paper has a data section no matter what they study, so this should be easy
 
 * Figures in this section caaaan be included, but will usually be for the purpose of contextualizing your sample. brain storm yourself here! If you come up with a figure to convey why your data are useful towards your problem run with it!
 
+**IN DEPTH DATA WRITE UP** 
+
+1. Introduce that you have a sample of _N_ (check your old codes) quasars in the SDSS-RM field that have been thoroughly characterized via RM techniques utilizing the SDSS-RM and SDSS-V. You'll then mention this includes spectra taken from _XXXX-XXXX_ (see you light curve plot for years), as well as both well constrained continuum lags and Hb, Ha, and Mg II lags of your _N_ quasar sample. Give some pertinent stats you think are useful about your data, and I think after a small intro paragraph, maybe subsections on how the spectra were obtained and lags will come next.
+
+2. Subsection on spectra; Here you can restate your spectra have been collected _XXXX-XXXX_ which were collected as a part of the SDSS-RM and SDSS-V campaigns. These are optical spectra all taken with the BOSS multi object spectrographs on the SDSS telescope. You can find a bunch of the specifics and references under the spectroscopy sections in the papers I list below, and definitely reference every instrument and so on. You'll want to mention things like average cadence, wavelength range, typical S/N, spectral resolution (be meticulous, it will fill out a lot of the page too!). 
+Also, your data is split into 3 folders (plate, DR18, FPS) but really there are only two modes of collection; plate is were fibers were manually plugged into a huge plate to point at targets, FPS is a fiber positioning system where robots point everything (DR18 i.e. 'data release 18' includes this). I don't think you really need to mention this much, just contextualizing. 
+
+Own paragraph: Like many of these papers you'll want to at least mention the SDSS pipeline for spectra processing that these spectra have their flux calibrated with PrepSpec (cite Shen 2015, and 2016). Don't go into too much depth, tbh I ever remember the process off the dome, but I think Homayouni 2019 has the appropriate amount of depth in her second paragraph of section 2.2. Also this recent Stone 2025 paper I think has a great description too for more reference material, though they expound a bit more.
+
+If you read anything I forgot to mention you think is important between these papers, feel free to write about it! Really just be sure to cite a ton of people, and be concise but detailed, since this data was taken on the foundation of so many!
+
+3. Subsection on lags: This should feel pretty similar to the subsection before in terms of pacing. You'll basically want to have a paragraph or so on the continuum lags (Homayouni 2019) and similar for the Broad-Line lags (Grier 2017 and Shen 2023). Be detailed on their data (in addition to the spectra you use, Homayouni uses photometry too, discuss average cadance, Homayouni use _g_ and _i_-bands, discuss duration, etc.) Then be detailed on their lag recovery process (ICCF, JAVELIN, or PyROA), where you can certainly very briefly describe and "see ____ for more details" their paper. For the broad line lags, those use PyROA, so you can even do a "see section ____ for the use of PyROA" to your own later writing.
+
+**PAPERS YOU SHOULD LOOK AT:**
+
+**DATA CAME FROM HERE**
+Continuum Lags: [Homayouni et al. 2019](https://iopscience.iop.org/article/10.3847/1538-4357/ab2638)
+Early Hb Lags: [Grier et al. 2017](https://ui.adsabs.harvard.edu/abs/2017ApJ...851...21G/abstract)
+Complete Hb, Ha, Mg II lags (SDSS-RM Key Results paper): [Shen et al. 2023](https://ui.adsabs.harvard.edu/abs/2024ApJS..272...26S/abstract)
+Quasar Properties from here: [Shen et al. 2019](https://ui.adsabs.harvard.edu/abs/2019ApJS..241...34S/abstract)
+
+**Useful reference for data section**
+[Stone et al 2025](https://ui.adsabs.harvard.edu/abs/2025ApJ...991..218S/abstract)
+[Sharp et al 2024](https://ui.adsabs.harvard.edu/abs/2024ApJ...961...93S/abstract)
+
+**DR18 spectra from here (it is a much greater depth, don't worry to much)**
+[Almeida et al 2023](https://ui.adsabs.harvard.edu/abs/2023ApJS..267...44A/abstract)
+
 ### Analysis/Results
 This section is kinda like a methodology section, but you'll also include the immediate results of your methods, and expound upon them in the next section, the discussion. You have both looking for disk lag and BLR lag correlations in higher contamination %, as well as our current working goal of testing filter width for synthetic photometric BLR lags. These will likely make up the 2 subsections.
 
