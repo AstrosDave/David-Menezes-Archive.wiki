@@ -2,6 +2,8 @@
 
 Welcome to my PhD applications tracker. This page organizes the schools and programs I’m applying to, with details for each.
 
+You can view my CV here if needed: https://github.com/AstrosDave/David-Menezes-Archive/blob/main/David_CV%20(2025).pdf
+
 ---
 
 ![alt](https://upload.wikimedia.org/wikipedia/commons/3/31/Boston_University_wordmark.svg)
