@@ -67,6 +67,10 @@ This section is kinda like a methodology section, but you'll also include the im
 
 * We'll come up with plots for our current test! I'm currently thinking lag_measured_with_spectra - lag_synthetic_phot (how far off your result is from the known value) vs. synthetic Hb filter width. 
 
+<img width="560" height="727" alt="image" src="https://github.com/user-attachments/assets/148cccae-3a32-49f8-8c8a-0bbc8cffafc4" />
+
+^Not to include paper
+
 **Figures:**
 
 From your Jon meeting 3/6/2024:
