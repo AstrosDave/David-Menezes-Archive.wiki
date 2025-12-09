@@ -52,6 +52,12 @@ Quasar Properties from here: [Shen et al. 2019](https://ui.adsabs.harvard.edu/ab
 **DR18 spectra from here (it is a much greater depth, don't worry to much)**
 [Almeida et al 2023](https://ui.adsabs.harvard.edu/abs/2023ApJS..267...44A/abstract)
 
+**Figures:**
+
+<img width="579" height="735" alt="image" src="https://github.com/user-attachments/assets/93da889e-7dc6-447a-a49d-e991c5eb91e9" />
+
+^This figure is from [Homayouni et al. 2019](https://iopscience.iop.org/article/10.3847/1538-4357/ab2638). You can use it in your data section (citing it's from [Homayouni et al. 2019](https://iopscience.iop.org/article/10.3847/1538-4357/ab2638)) to show the sample of quasars she studied and their associated BLR contamination. This includes her parent sample of 222 quasars, while only 95 recovered well-defined lags (the population we are using). Since we only have BLR lags for Hb, Ha, and MgII, we only consider these contamination features in our study. I included here figure caption for reference.
+
 ### Analysis/Results
 This section is kinda like a methodology section, but you'll also include the immediate results of your methods, and expound upon them in the next section, the discussion. You have both looking for disk lag and BLR lag correlations in higher contamination %, as well as our current working goal of testing filter width for synthetic photometric BLR lags. These will likely make up the 2 subsections.
 
@@ -60,6 +66,39 @@ This section is kinda like a methodology section, but you'll also include the im
 * Show all of your contamination % plots
 
 * We'll come up with plots for our current test! I'm currently thinking lag_measured_with_spectra - lag_synthetic_phot (how far off your result is from the known value) vs. synthetic Hb filter width. 
+
+**Figures:**
+
+From your Jon meeting 3/6/2024:
+
+<img width="893" height="612" alt="image" src="https://github.com/user-attachments/assets/28a7865f-8473-4860-aedf-9a32af4fd397" />
+
+This is your plot testing the potential effect of Hb contamination of the i-filter for our continuum lags. BLR contaminating the i-filter would cause the i band to be more delayed meaning g-i lag would be longer. With sufficient contamination, g-i lag should be similar to the Hb lag, and we may see evidence of this in our most contaminated source (find out which quasar this is) at $f_{Hb} \approx 12%$, which displays agreement between the g-i and Hb lag. 12% contamination is not a lot all things considered, so it would be nice to test this on a more contaminated sample, as this one result isn't enough to say anything about the potential of photometric BLR RM as a whole.
+
+* Make title "Lag Relation Among Hb Contaminated i-Filter Sample"
+* Include a y=x line
+
+<img width="892" height="612" alt="image" src="https://github.com/user-attachments/assets/e7371d29-4d14-465c-a7b6-3fe69d338aa9" />
+
+Similar tested idea as the Hb plot, but here we see no convincing agreement between continuum and Ha lags. That said, at least for the most contaminated quasar the Ha lag uncertainty is rather large, and while it is likely not of the scale of 2 days (like it's continuum lag), a more statistically significant result would be pending a better lag measurement.
+
+* Make title "Lag Relation Among Ha Contaminated i-Filter Sample"
+* Include a y=x line
+
+<img width="892" height="610" alt="image" src="https://github.com/user-attachments/assets/d8356b84-d76f-406d-88fa-86bf5ea8ea4d" />
+
+This plot is different from the other two in that it is colored by the MgII contamination of the **g-filter**. When BLR contamination occurs in the g-filter, hypothetically the g-filter would have a larger delay making g-i negative if contaminated enough g occurs after i. If sufficiently contaminated, the continuum lag = -MgII lag (since it would be effectively BLR - i lag).We really don't see this, and in fact our most contaminated quasars exhibit extremely large lags (maybe check if your accidentally plotting -continuum lag on the y-axis?)
+
+* Make title "Lag Relation Among MgII Contaminated g-Filter Sample"
+* Include a y=-x line
+
+<img width="1352" height="466" alt="image" src="https://github.com/user-attachments/assets/8de83679-65a3-4e12-9c29-45e55a514bdb" />
+
+Could maybe include a figure like this? It will show your spectra data, and demonstrate how you obtain the synthetic flux within a chosen Hb filter.
+It will also show the MC distribution on the right, showing how you estimated the uncertainty of the flux for each data point in your lightcurve.
+
+<img width="1044" height="473" alt="image" src="https://github.com/user-attachments/assets/6bef1db5-8e20-4942-af3d-75768557a8f8" />
+
 
 ### Discussion
 Now you will talk about the greater implication of your findings. This section may be shorter than that of a paper since you are technically not publishing if you like, but should definitely convey what your findings entail! 
