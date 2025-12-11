@@ -23,13 +23,6 @@ You can view my CV here if needed: https://github.com/AstrosDave/David-Menezes-A
 - **Funding Info:**  
 - **Notes:**  
 
-### Program: [PhD in Computer Engineering](https://www.bu.edu/eng/academics/explore-degree-programs/phd-in-computer-engineering/)
-- **Application Deadline: December 15**  
-- **Faculty of Interest:**  
-- **Research Fit:**  
-- **Funding Info:**  
-- **Notes:**  
-
 ### Program: [PhD in Electrical Engineering](https://www.bu.edu/eng/academics/explore-degree-programs/phd-in-electrical-engineering/)
 - **Application Deadline: December 15**  
 - **Faculty of Interest:**  
