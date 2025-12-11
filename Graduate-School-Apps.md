@@ -108,13 +108,6 @@ You can view my CV here if needed: https://github.com/AstrosDave/David-Menezes-A
 ![alt](https://brand.tufts.edu/sites/g/files/lrezom786/files/styles/large/public/2022-09/Tufts-logo-4c_5.jpg?itok=pQ14NYSX)
 ## 🏫 Tufts University
 
-### Program: [PhD in Physics](https://asegrad.tufts.edu/program/physics-and-physics-astrophysics-doctorate?utm_source=tuftsedu&utm_medium=website&utm_campaign=graduate-program-form)
-- **Application Deadline:**  
-- **Faculty of Interest:**  
-- **Research Fit:**  
-- **Funding Info:**  
-- **Notes:**  
-
 ### Program: [PhD in Electrical and Computer Engineering](https://asegrad.tufts.edu/program/electrical-and-computer-engineering-doctorate?utm_source=tuftsedu&utm_medium=website&utm_campaign=graduate-program-form)
 - **Application Deadline:**  
 - **Faculty of Interest:**  
