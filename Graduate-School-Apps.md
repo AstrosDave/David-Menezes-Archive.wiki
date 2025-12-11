@@ -11,31 +11,18 @@ You can view my CV here if needed: https://github.com/AstrosDave/David-Menezes-A
 
 ### Program: [PhD in Physics (Offers a few different programs)](https://www.bu.edu/physics/graduate-program/graduate-program-admissions/)
 - **Application Deadline: December 15**  
-- **Faculty of Interest:**  
-- **Research Fit:**  
-- **Funding Info:**  
-- **Notes:**  
+
 
 ### Program: [PhD in Systems Engineering](https://www.bu.edu/eng/academics/explore-degree-programs/phd-in-systems-engineering-se/)
 - **Application Deadline: December 15**  
-- **Faculty of Interest:**  
-- **Research Fit:**  
-- **Funding Info:**  
-- **Notes:**  
+
 
 ### Program: [PhD in Electrical Engineering](https://www.bu.edu/eng/academics/explore-degree-programs/phd-in-electrical-engineering/)
 - **Application Deadline: December 15**  
-- **Faculty of Interest:**  
-- **Research Fit:**  
-- **Funding Info:**  
-- **Notes:**  
+
 
 ### Program: [PhD in Mechanical Engineering](https://www.bu.edu/eng/academics/explore-degree-programs/phd-in-meche/)
 - **Application Deadline: December 15**  
-- **Faculty of Interest:**  
-- **Research Fit:**  
-- **Funding Info:**  
-- **Notes:**  
 
 
 
