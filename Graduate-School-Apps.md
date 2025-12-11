@@ -32,25 +32,14 @@ You can view my CV here if needed: https://github.com/AstrosDave/David-Menezes-A
 ## 🏫 Massachusetts Institute of Technology
 
 ### Program: [PhD in Physics](https://oge.mit.edu/programs/physics/)
-- **Application Deadline:**  
-- **Faculty of Interest:**  
-- **Research Fit:**  
-- **Funding Info:**  
-- **Notes:**  
+- **Application Deadline: December 15**   
+
 
 ### Program: [PhD in Mechanical Engineering](https://oge.mit.edu/programs/mechanical-engineering/)
-- **Application Deadline:**  
-- **Faculty of Interest:**  
-- **Research Fit:**  
-- **Funding Info:**  
-- **Notes:**  
+- **Application Deadline: December 15**  
 
 ### Program: [PhD in Electrical Engineering](https://oge.mit.edu/programs/electrical-engineering-and-computer-science/)
-- **Application Deadline:**  
-- **Faculty of Interest:**  
-- **Research Fit:**  
-- **Funding Info:**  
-- **Notes:**  
+- **Application Deadline: December 15**  
 
 ---
 
@@ -58,11 +47,7 @@ You can view my CV here if needed: https://github.com/AstrosDave/David-Menezes-A
 ## 🏫 Boston College
 
 ### [Program: PhD in Physics](https://www.bc.edu/content/bc-web/schools/morrissey/departments/physics/graduate.html)
-- **Application Deadline:**  
-- **Faculty of Interest:**  
-- **Research Fit:**  
-- **Funding Info:**  
-- **Notes:**  
+- **Application Deadline: December 15**  
 
 ---
 
@@ -77,18 +62,10 @@ You can view my CV here if needed: https://github.com/AstrosDave/David-Menezes-A
 - **Notes:**  
 
 ### Program: [PhD in Electrical Engineering](https://catalog.northeastern.edu/graduate/engineering/electrical-computer/electrical-engineering-phd/)
-- **Application Deadline:**  
-- **Faculty of Interest:**  
-- **Research Fit:**  
-- **Funding Info:**  
-- **Notes:**  
+- **Application Deadline: December 15**  
 
 ### Program: [PhD in Mechanical Engineering](https://catalog.northeastern.edu/graduate/engineering/mechanical-industrial/mechanical-engineering-phd/)
-- **Application Deadline:**  
-- **Faculty of Interest:**  
-- **Research Fit:**  
-- **Funding Info:**  
-- **Notes:**  
+- **Application Deadline: December 15**  
 
 ---
 
@@ -96,18 +73,10 @@ You can view my CV here if needed: https://github.com/AstrosDave/David-Menezes-A
 ## 🏫 Tufts University
 
 ### Program: [PhD in Electrical and Computer Engineering](https://asegrad.tufts.edu/program/electrical-and-computer-engineering-doctorate?utm_source=tuftsedu&utm_medium=website&utm_campaign=graduate-program-form)
-- **Application Deadline:**  
-- **Faculty of Interest:**  
-- **Research Fit:**  
-- **Funding Info:**  
-- **Notes:**  
+- **Application Deadline: December 15**  
 
 ### Program: [PhD in Mechanical Engineering](https://asegrad.tufts.edu/program/mechanical-engineering-doctorate?utm_source=tuftsedu&utm_medium=website&utm_campaign=graduate-program-form)
-- **Application Deadline:**  
-- **Faculty of Interest:**  
-- **Research Fit:**  
-- **Funding Info:**  
-- **Notes:**  
+- **Application Deadline: December 15**  
 
 ---
 
@@ -115,25 +84,13 @@ You can view my CV here if needed: https://github.com/AstrosDave/David-Menezes-A
 ## 🏫 Harvard University
 
 ### Program: [PhD in Applied Physics](https://gsas.harvard.edu/program/applied-physics)
-- **Application Deadline:**  
-- **Faculty of Interest:**  
-- **Research Fit:**  
-- **Funding Info:**  
-- **Notes:**  
+- **Application Deadline: December 15**  
 
 ### Program: [PhD in Electrical Engineering](https://gsas.harvard.edu/program/electrical-engineering)
-- **Application Deadline:**  
-- **Faculty of Interest:**  
-- **Research Fit:**  
-- **Funding Info:**  
-- **Notes:**  
+- **Application Deadline: December 15**  
 
 ### Program: [PhD in Physics](https://gsas.harvard.edu/program/physics)
-- **Application Deadline:**  
-- **Faculty of Interest:**  
-- **Research Fit:**  
-- **Funding Info:**  
-- **Notes:**  
+- **Application Deadline: December 15**  
 
 ---
 
