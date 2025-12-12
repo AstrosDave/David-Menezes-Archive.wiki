@@ -38,7 +38,7 @@ You can view my CV here if needed: https://github.com/AstrosDave/David-Menezes-A
 ### Program: [PhD in Mechanical Engineering](https://oge.mit.edu/programs/mechanical-engineering/)
 - **Application Deadline: December 15**  
 
-### Program: [PhD in Electrical Engineering](https://oge.mit.edu/programs/electrical-engineering-and-computer-science/)
+### Program: [PhD in Nuclear Science & Engineering](https://oge.mit.edu/programs/electrical-engineering-and-computer-science/)
 - **Application Deadline: December 15**  
 
 ---
