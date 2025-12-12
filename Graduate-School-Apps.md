@@ -55,11 +55,7 @@ You can view my CV here if needed: https://github.com/AstrosDave/David-Menezes-A
 ## 🏫 Northeastern University
 
 ### Program: [PhD in Physics](https://catalog.northeastern.edu/graduate/science/physics/physics-phd/)
-- **Application Deadline:**  
-- **Faculty of Interest:**  
-- **Research Fit:**  
-- **Funding Info:**  
-- **Notes:**  
+- **Application Deadline: December 15**  
 
 ### Program: [PhD in Electrical Engineering](https://catalog.northeastern.edu/graduate/engineering/electrical-computer/electrical-engineering-phd/)
 - **Application Deadline: December 15**  
